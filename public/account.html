@@ -1,0 +1,644 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>User Account - MyShop</title>
+
+  <!-- Bootstrap 5 -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+
+  <style>
+    body {
+      background: #f8f9fa;
+      font-family: 'Segoe UI', sans-serif;
+    }
+
+    /* Navbar Styling */
+    .navbar {
+      background: #2036b4;
+    }
+    .navbar-brand {
+      font-weight: bold;
+      color: #fff !important;
+      font-size: 1.4rem;
+    }
+    .navbar-nav .nav-link {
+      color: #fff !important;
+      margin-right: 15px;
+      transition: 0.3s;
+    }
+    .navbar-nav .nav-link:hover {
+      color: #ffcc00 !important;
+    }
+
+    /* Account Page */
+    .account-container {
+      max-width: 1100px;
+      margin: 90px auto 30px; /* pushed down to avoid navbar overlap */
+    }
+    .card {
+      border-radius: 15px;
+    }
+    .profile-pic {
+      width: 120px;
+      height: 120px;
+      object-fit: cover;
+      border-radius: 50%;
+      border: 4px solid #2036b4;
+    }
+  </style>
+</head>
+<body>
+  
+ <!-- Navigation -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-primary shadow-sm sticky-top">
+    <div class="container">
+      <a class="navbar-brand fw-bold d-lg-none" href="index.html">
+        <i class="fas fa-shopping-bag me-2"></i>
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavDropdown">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse py-2" id="navbarNavDropdown">
+        <a class="navbar-brand fw-bold d-none d-lg-block me-4" href="index.html">
+          <i class="fas fa-shopping-bag me-2"></i>
+        </a>
+       <ul class="navbar-nav me-auto mb-2 mb-lg-0 gap-lg-2">
+          <li class="nav-item">
+            <a class="nav-link" href="index.html"><i class="fas fa-home me-1"></i>Home</a>
+          </li>
+           <li class="nav-item"><a class="nav-link" href="men.html">Men</a></li>
+          <li class="nav-item"><a class="nav-link" href="women.html">Women</a></li>
+          <li class="nav-item"><a class="nav-link" href="footwear.html">Footwear</a></li>
+          <li class="nav-item"><a class="nav-link" href="accessories.html">Accessories</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact Us</a></li>
+        </ul>
+
+        <!-- Search + Cart -->
+        <form class="d-flex me-3" role="search">
+          <input class="form-control rounded-pill me-2" type="search" placeholder="Search products...">
+          <button class="btn btn-light rounded-pill" type="submit"><i class="fas fa-search"></i></button>
+        </form>
+        <a href="cart.html" class="btn btn-outline-light position-relative me-2">
+          <i class="fas fa-shopping-cart"></i>
+          <span id="cart-count" class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger" style="font-size:0.7rem;">0</span>
+        </a>
+        <a href="account.html" class="btn btn-light d-none d-lg-inline"><i class="fas fa-user"></i></a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Account Page -->
+  <div class="container account-container">
+    <div class="row">
+      <!-- Sidebar -->
+      <div class="col-md-3 mb-3">
+        <div class="list-group">
+          <a href="#profile" class="list-group-item list-group-item-action active"><i class="fa fa-user me-2"></i>
+            Profile</a>
+          <a href="#address" class="list-group-item list-group-item-action"><i class="fa fa-map-marker-alt me-2"></i>
+            Address</a>
+          <a href="cart.html" class="list-group-item list-group-item-action"><i class="fa fa-box me-2"></i> Orders</a>
+          <a href="settings.html" class="list-group-item list-group-item-action"><i class="fa fa-cog me-2"></i>
+            Settings</a>
+          <a href="login.html" class="list-group-item list-group-item-action text-danger"><i
+              class="fa fa-sign-out-alt me-2"></i> Logout</a>
+        </div>
+      </div>
+
+      <!-- Content -->
+      <div class="col-md-9">
+
+        <!-- Profile -->
+        <div class="card mb-4" id="profile">
+          <div class="card-body text-center">
+            <img src="https://via.placeholder.com/120" alt="Profile Picture" class="profile-pic mb-3" id="profileImage">
+            <h5 class="card-title" id="profileName">Aryan Raj</h5>
+            <p class="card-text text-muted" id="profileEmail">raj@example.com</p>
+            <p class="card-text" id="profilePhone">+91 9876543210</p>
+            <button class="btn btn-primary btn-sm" data-bs-toggle="modal" data-bs-target="#editProfileModal">
+              <i class="fa fa-edit me-2"></i>Edit Profile
+            </button>
+          </div>
+        </div>
+
+        <!-- ✨ Edit Profile Modal -->
+        <div class="modal fade" id="editProfileModal" tabindex="-1">
+          <div class="modal-dialog">
+            <div class="modal-content">
+              <form id="editProfileForm">
+                <div class="modal-header">
+                  <h5 class="modal-title">Edit Profile</h5>
+                  <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                  <div class="text-center mb-3">
+                    <img src="https://via.placeholder.com/120" alt="Profile" class="profile-pic" id="editProfileImage">
+                    <input type="file" class="form-control mt-2" id="profilePicUpload">
+                  </div>
+                  <div class="mb-3">
+                    <label class="form-label">Full Name</label>
+                    <input type="text" class="form-control" id="editName">
+                  </div>
+                  <div class="mb-3">
+                    <label class="form-label">Email</label>
+                    <input type="email" class="form-control" id="editEmail">
+                  </div>
+                  <div class="mb-3">
+                    <label class="form-label">Phone</label>
+                    <input type="text" class="form-control" id="editPhone">
+                  </div>
+                </div>
+                <div class="modal-footer">
+                  <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cancel</button>
+                  <button type="submit" class="btn btn-primary"><i class="fa fa-save me-2"></i>Save</button>
+                </div>
+              </form>
+            </div>
+          </div>
+        </div>
+
+        <!-- Address -->
+        <div class="card mb-4" id="address">
+          <div class="card-header bg-primary text-white">
+            <h6 class="mb-0">Saved Addresses</h6>
+          </div>
+          <div class="card-body">
+            <ul id="addressList" class="list-unstyled mb-3"></ul>
+            <button class="btn btn-outline-primary btn-sm" data-bs-toggle="modal" data-bs-target="#addressModal">
+              <i class="fa fa-plus me-2"></i>Add Address
+            </button>
+          </div>
+        </div>
+
+        <!-- 📍 Add/Edit Address Modal -->
+        <div class="modal fade" id="addressModal" tabindex="-1">
+          <div class="modal-dialog">
+            <div class="modal-content">
+              <form id="addressForm">
+                <div class="modal-header">
+                  <h5 class="modal-title">Add / Edit Address</h5>
+                  <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                  <input type="hidden" id="editIndex">
+                  <div class="mb-3">
+                    <label class="form-label">Label (e.g. Home, Office)</label>
+                    <input type="text" class="form-control" id="addressLabel" required>
+                  </div>
+                  <div class="mb-3">
+                    <label class="form-label">Full Address</label>
+                    <textarea class="form-control" id="addressText" rows="2" required></textarea>
+                  </div>
+                </div>
+                <div class="modal-footer">
+                  <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cancel</button>
+                  <button type="submit" class="btn btn-primary">
+                    <i class="fa fa-save me-2"></i>Save
+                  </button>
+                </div>
+              </form>
+            </div>
+          </div>
+        </div>
+
+        <!-- Orders -->
+        <section id="orders">
+          <div class="card mb-4">
+            <div class="card-header bg-primary text-white">
+              <h6 class="mb-0">My Orders</h6>
+            </div>
+            <div class="card-body" id="orders-list">
+              <p class="text-muted">No orders yet.</p>
+            </div>
+            <div class="cart-total mt-4 p-3 border-top">
+              <h5>Total: <span id="order-total">₹0</span></h5>
+              <button class="btn btn-checkout mt-2 w-100" data-bs-toggle="modal" data-bs-target="#paymentModal">
+                <i class="fa fa-credit-card me-1"></i> Proceed All
+              </button>
+              <button class="btn btn-danger mt-2 w-100" onclick="cancelAllOrders()">
+                <i class="fa fa-times me-1"></i> Cancel All Orders
+              </button>
+            </div>
+          </div>
+        </section>
+
+
+
+        <!-- 💳 Payment Modal -->
+        <div class="modal fade" id="paymentModal" tabindex="-1">
+          <div class="modal-dialog">
+            <div class="modal-content">
+              <form id="paymentForm">
+                <div class="modal-header">
+                  <h5 class="modal-title">Complete Payment</h5>
+                  <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                  <p><strong>Total Amount:</strong> <span id="modalTotal">₹0</span></p>
+                  <div class="mb-3">
+                    <label class="form-label">Payment Method</label>
+                    <select class="form-select" id="paymentMethod" required>
+                      <option value="">Select</option>
+                      <option value="card">Credit / Debit Card</option>
+                      <option value="upi">UPI</option>
+                      <option value="netbanking">Net Banking</option>
+                      <option value="cod">Cash on Delivery</option>
+                    </select>
+                  </div>
+                  <div class="mb-3">
+                    <label class="form-label">Card / UPI / Account Number</label>
+                    <input type="text" class="form-control" id="paymentDetails" placeholder="Enter details" required>
+                  </div>
+                </div>
+                <div class="modal-footer">
+                  <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cancel</button>
+                  <button type="submit" class="btn btn-success"><i class="fa fa-check me-1"></i> Pay Now</button>
+                </div>
+              </form>
+            </div>
+          </div>
+        </div>
+
+
+        <!-- Extra styling for cart total -->
+        <style>
+          .btn-checkout {
+            background: #2036b4;
+            color: #fff;
+            border-radius: 30px;
+            padding: 10px 20px;
+            transition: 0.3s;
+          }
+
+          .btn-checkout:hover {
+            background: #15268f;
+            color: #fff;
+          }
+        </style>
+
+        <!-- Settings -->
+        <div class="card mb-4" id="settings">
+          <div class="card-header bg-primary text-white">
+            <h6 class="mb-0">Account Settings</h6>
+          </div>
+          <div class="card-body">
+            <button class="btn btn-outline-secondary btn-sm" data-bs-toggle="modal"
+              data-bs-target="#changePasswordModal">
+              <i class="fa fa-key me-2"></i>Change Password
+            </button>
+            <button class="btn btn-outline-danger btn-sm ms-2" id="deleteAccountBtn">
+              <i class="fa fa-trash me-2"></i>Delete Account
+            </button>
+          </div>
+        </div>
+
+        <!-- 🔑 Change Password Modal -->
+        <div class="modal fade" id="changePasswordModal" tabindex="-1">
+          <div class="modal-dialog">
+            <div class="modal-content">
+              <form id="changePasswordForm">
+                <div class="modal-header">
+                  <h5 class="modal-title">Change Password</h5>
+                  <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                  <div class="mb-3">
+                    <label class="form-label">Old Password</label>
+                    <input type="password" class="form-control" id="oldPassword" required>
+                  </div>
+                  <div class="mb-3">
+                    <label class="form-label">New Password</label>
+                    <input type="password" class="form-control" id="newPassword" required>
+                  </div>
+                  <div class="mb-3">
+                    <label class="form-label">Confirm New Password</label>
+                    <input type="password" class="form-control" id="confirmPassword" required>
+                  </div>
+                </div>
+                <div class="modal-footer">
+                  <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cancel</button>
+                  <button type="submit" class="btn btn-primary"><i class="fa fa-save me-2"></i>Update</button>
+                </div>
+              </form>
+            </div>
+          </div>
+        </div>
+
+        <script>
+          // ✅ Update cart count (sums quantities, not just items)
+          function updateCartCount() {
+            const cart = JSON.parse(localStorage.getItem("cart")) || [];
+            const cartCount = document.getElementById("cart-count");
+
+            if (cartCount) {
+              let totalQty = 0;
+              cart.forEach(item => {
+                totalQty += item.qty || 1; // fallback if qty is missing
+              });
+              cartCount.innerText = totalQty;
+            }
+          }
+
+          // Run on page load
+          updateCartCount();
+        </script>
+
+
+
+          <!-- Order History script -->
+
+        <script>
+          function loadOrders() {
+            const orders = JSON.parse(localStorage.getItem("orders")) || [];
+            const container = document.getElementById("orders-list");
+            const orderTotal = document.getElementById("order-total");
+
+            if (!container) return;
+
+            container.innerHTML = "";
+            let total = 0;
+
+            if (orders.length === 0) {
+              container.innerHTML = `<p class="text-muted">No orders yet.</p>`;
+              if (orderTotal) orderTotal.innerText = "₹0";
+              return;
+            }
+
+            orders.forEach((order, idx) => {
+              let itemsHTML = order.items.map(item => {
+                total += item.price * item.qty;
+                return `<li>${item.name} (x${item.qty}) - ₹${item.price * item.qty}</li>`;
+              }).join("");
+
+              let buttons = "";
+              if (order.status === "Pending Payment") {
+                buttons = `
+        <button class="btn btn-success btn-sm me-2" onclick="payOrder(${idx})">
+          <i class="fa fa-credit-card me-1"></i>Pay Now
+        </button>
+        <button class="btn btn-danger btn-sm" onclick="cancelOrder(${idx})">
+          <i class="fa fa-times me-1"></i>Cancel Order
+        </button>`;
+              }
+
+              container.innerHTML += `
+      <div class="card mb-3 p-3">
+        <p><strong>Order #${order.id}</strong></p>
+        <p><strong>Status:</strong> ${order.status}</p>
+        <p><strong>Date:</strong> ${order.date}</p>
+        <ul>${itemsHTML}</ul>
+        <div>${buttons}</div>
+      </div>
+    `;
+            });
+
+            if (orderTotal) orderTotal.innerText = "₹" + total;
+          }
+
+          // 🔹 Pay Now function
+          function payOrder(index) {
+            let orders = JSON.parse(localStorage.getItem("orders")) || [];
+            if (orders[index].status !== "Pending Payment") return;
+
+            orders[index].status = "Paid";
+            localStorage.setItem("orders", JSON.stringify(orders));
+            alert("✅ Payment successful for Order #" + orders[index].id);
+            loadOrders();
+          }
+
+          // 🔹 Cancel single order
+          function cancelOrder(index) {
+            if (!confirm("⚠ Are you sure you want to cancel this order?")) return;
+
+            let orders = JSON.parse(localStorage.getItem("orders")) || [];
+            orders.splice(index, 1);
+            localStorage.setItem("orders", JSON.stringify(orders));
+            alert("❌ Order cancelled.");
+            loadOrders();
+          }
+
+          // 🔹 Cancel all orders
+          function cancelAllOrders() {
+            if (!confirm("⚠ Are you sure you want to cancel ALL orders?")) return;
+
+            localStorage.removeItem("orders");
+            alert("❌ All orders have been cancelled.");
+            loadOrders();
+          }
+
+          // 🔹 Initialize on load
+          loadOrders();
+        </script>
+
+
+
+
+
+
+
+             <!-- Profile script -->
+        <script>
+          // ✅ Load profile from localStorage
+          function loadProfile() {
+            const profile = JSON.parse(localStorage.getItem("profile")) || {
+              name: "Aryan Raj",
+              email: "raj@example.com",
+              phone: "+91 9876543210",
+              image: "https://via.placeholder.com/120"
+            };
+
+            document.getElementById("profileName").innerText = profile.name;
+            document.getElementById("profileEmail").innerText = profile.email;
+            document.getElementById("profilePhone").innerText = profile.phone;
+            document.getElementById("profileImage").src = profile.image;
+            document.getElementById("editProfileImage").src = profile.image;
+
+            document.getElementById("editName").value = profile.name;
+            document.getElementById("editEmail").value = profile.email;
+            document.getElementById("editPhone").value = profile.phone;
+          }
+
+          // ✅ Handle profile picture preview
+          document.getElementById("profilePicUpload").addEventListener("change", function (e) {
+            const file = e.target.files[0];
+            if (file) {
+              const reader = new FileReader();
+              reader.onload = function (event) {
+                document.getElementById("editProfileImage").src = event.target.result;
+              };
+              reader.readAsDataURL(file);
+            }
+          });
+
+          // ✅ Save profile
+          document.getElementById("editProfileForm").addEventListener("submit", function (e) {
+            e.preventDefault();
+            const updatedProfile = {
+              name: document.getElementById("editName").value,
+              email: document.getElementById("editEmail").value,
+              phone: document.getElementById("editPhone").value,
+              image: document.getElementById("editProfileImage").src
+            };
+            localStorage.setItem("profile", JSON.stringify(updatedProfile));
+            loadProfile();
+            bootstrap.Modal.getInstance(document.getElementById("editProfileModal")).hide();
+          });
+
+          // Run on page load
+          loadProfile();
+        </script>
+
+
+
+
+
+           <!-- Address script -->
+        <script>
+          // ✅ Load saved addresses
+          let addresses = JSON.parse(localStorage.getItem("addresses")) || [
+            { label: "Home", text: "123, MG Road, Bangalore" },
+            { label: "Office", text: "45, IT Park, Pune" }
+          ];
+
+          function renderAddresses() {
+            const list = document.getElementById("addressList");
+            list.innerHTML = "";
+            addresses.forEach((addr, i) => {
+              list.innerHTML += `
+                <li class="mb-2">
+                  <strong>${addr.label}:</strong> ${addr.text}
+                  <button class="btn btn-sm btn-outline-secondary ms-2" onclick="editAddress(${i})">
+                    <i class="fa fa-edit"></i>
+                  </button>
+                  <button class="btn btn-sm btn-outline-danger ms-1" onclick="deleteAddress(${i})">
+                    <i class="fa fa-trash"></i>
+                  </button>
+                </li>
+              `;
+            });
+            localStorage.setItem("addresses", JSON.stringify(addresses));
+          }
+
+          // ✅ Add / Edit address
+          document.getElementById("addressForm").addEventListener("submit", function (e) {
+            e.preventDefault();
+            const label = document.getElementById("addressLabel").value;
+            const text = document.getElementById("addressText").value;
+            const editIndex = document.getElementById("editIndex").value;
+
+            if (editIndex !== "") {
+              addresses[editIndex] = { label, text }; // update existing
+            } else {
+              addresses.push({ label, text }); // add new
+            }
+
+            renderAddresses();
+            bootstrap.Modal.getInstance(document.getElementById("addressModal")).hide();
+            this.reset();
+            document.getElementById("editIndex").value = "";
+          });
+
+          // ✅ Edit function
+          function editAddress(i) {
+            document.getElementById("editIndex").value = i;
+            document.getElementById("addressLabel").value = addresses[i].label;
+            document.getElementById("addressText").value = addresses[i].text;
+            new bootstrap.Modal(document.getElementById("addressModal")).show();
+          }
+
+          // ✅ Delete function
+          function deleteAddress(i) {
+            if (confirm("Delete this address?")) {
+              addresses.splice(i, 1);
+              renderAddresses();
+            }
+          }
+
+          // Initial render
+          renderAddresses();
+        </script>
+
+
+
+        <!-- Profile script -->
+        <script>
+          // ✅ Load or set default password
+          if (!localStorage.getItem("password")) {
+            localStorage.setItem("password", "123456"); // default password
+          }
+
+          // ✅ Handle password change
+          document.getElementById("changePasswordForm").addEventListener("submit", function (e) {
+            e.preventDefault();
+
+            const oldPass = document.getElementById("oldPassword").value;
+            const newPass = document.getElementById("newPassword").value;
+            const confirmPass = document.getElementById("confirmPassword").value;
+            const savedPass = localStorage.getItem("password");
+
+            if (oldPass !== savedPass) {
+              alert("❌ Old password is incorrect!");
+              return;
+            }
+            if (newPass !== confirmPass) {
+              alert("❌ New passwords do not match!");
+              return;
+            }
+
+            localStorage.setItem("password", newPass);
+            alert("✅ Password changed successfully!");
+            document.getElementById("changePasswordForm").reset();
+            bootstrap.Modal.getInstance(document.getElementById("changePasswordModal")).hide();
+          });
+
+          // ✅ Delete account
+          document.getElementById("deleteAccountBtn").addEventListener("click", function () {
+            if (confirm("⚠ Are you sure you want to delete your account? This action cannot be undone.")) {
+              localStorage.clear();
+              alert("✅ Account deleted!");
+              location.reload(); // reload to reset UI
+            }
+          });
+        </script>
+
+        <script>
+          // ✅ Checkout: save order and redirect to payment page
+          document.querySelector(".btn-checkout").addEventListener("click", () => {
+            const cart = JSON.parse(localStorage.getItem("cart")) || [];
+            if (cart.length === 0) {
+              alert("Your cart is empty.");
+              return;
+            }
+
+            let orders = JSON.parse(localStorage.getItem("orders")) || [];
+            const orderId = Date.now(); // unique order ID
+            const newOrder = {
+              id: orderId,
+              items: cart,
+              status: "Pending Payment",
+              date: new Date().toLocaleString()
+            };
+
+            orders.push(newOrder);
+            localStorage.setItem("orders", JSON.stringify(orders));
+            localStorage.removeItem("cart"); // clear cart after checkout
+
+            window.location.href = "payment.html"; // 🔥 go to payment instead of account
+          });
+        </script>
+      </div>
+    </div>
+  </div>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>

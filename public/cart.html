@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Your Shopping Cart</title>
+
+  <!-- Bootstrap & Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+  <!-- Custom CSS -->
+ 
+
+  <style>
+    body {
+      background: #f8f9fa;
+      font-family: 'Segoe UI', sans-serif;
+    }
+    .navbar { background: #2036b4; }
+    /* Navbar Styling */
+    .navbar {
+      background: #2036b4;
+    }
+    .navbar-brand {
+      font-weight: bold;
+      color: #fff !important;
+      font-size: 1.4rem;
+    }
+    .navbar-nav .nav-link {
+      color: #fff !important;
+      margin-right: 15px;
+      transition: 0.3s;
+    }
+    .navbar-nav .nav-link:hover {
+      color: #ffcc00 !important;
+    }
+    .cart-container {
+      max-width: 1100px;
+      margin: 90px auto 30px; 
+      background: #fff;
+      padding: 20px;
+      border-radius: 15px;
+      box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+    }
+    .cart-header {
+      font-size: 1.8rem;
+      font-weight: bold;
+      color: #2036b4;
+      margin-bottom: 20px;
+    }
+    .cart-item { border-bottom: 1px solid #eee; padding: 15px 0; }
+    .cart-item img { max-width: 80px; border-radius: 8px; }
+    .cart-title { font-weight: 600; font-size: 1rem; }
+    .cart-price { color: #2036b4; font-weight: bold; font-size: 1rem; }
+    .cart-quantity input {
+      width: 70px; text-align: center; border: 1px solid #ccc;
+      border-radius: 8px; padding: 4px;
+    }
+    .btn-remove { color: red; border: none; background: none; font-size: 1.2rem; cursor: pointer; }
+    .btn-remove:hover { transform: scale(1.2); }
+    .cart-total { text-align: right; margin-top: 20px; }
+    .btn-checkout {
+      background: #2036b4; color: #fff; border-radius: 30px;
+      padding: 10px 25px; transition: 0.3s;
+    }
+    .btn-checkout:hover { background: #15268f; }
+    .btn-checkout:disabled { background: #ccc; cursor: not-allowed; }
+
+    /* Mobile adjustments */
+    @media (max-width: 768px) {
+      .cart-item { text-align: center; }
+      .cart-item img { margin-bottom: 10px; }
+      .cart-title, .cart-price, .cart-quantity, .btn-remove { margin-top: 8px; }
+      .cart-total { text-align: center; }
+    }
+  </style>
+</head>
+<body>
+
+ <!-- Navigation -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-primary shadow-sm sticky-top">
+    <div class="container">
+      <a class="navbar-brand fw-bold d-lg-none" href="index.html">
+        <i class="fas fa-shopping-bag me-2"></i>
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavDropdown">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse py-2" id="navbarNavDropdown">
+        <a class="navbar-brand fw-bold d-none d-lg-block me-4" href="index.html">
+          <i class="fas fa-shopping-bag me-2"></i>
+        </a>
+       <ul class="navbar-nav me-auto mb-2 mb-lg-0 gap-lg-2">
+          <li class="nav-item">
+            <a class="nav-link" href="index.html"><i class="fas fa-home me-1"></i>Home</a>
+          </li>
+           <li class="nav-item"><a class="nav-link" href="men.html">Men</a></li>
+          <li class="nav-item"><a class="nav-link" href="women.html">Women</a></li>
+          <li class="nav-item"><a class="nav-link" href="footwear.html">Footwear</a></li>
+          <li class="nav-item"><a class="nav-link" href="accessories.html">Accessories</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact Us</a></li>
+        </ul>
+
+        <!-- Search + Cart -->
+        <form class="d-flex me-3" role="search">
+          <input class="form-control rounded-pill me-2" type="search" placeholder="Search products...">
+          <button class="btn btn-light rounded-pill" type="submit"><i class="fas fa-search"></i></button>
+        </form>
+        <a href="cart.html" class="btn btn-outline-light position-relative me-2">
+          <i class="fas fa-shopping-cart"></i>
+          <span id="cart-count" class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger" style="font-size:0.7rem;">0</span>
+        </a>
+        <a href="account.html" class="btn btn-light d-none d-lg-inline"><i class="fas fa-user"></i></a>
+      </div>
+    </div>
+  </nav>
+ <!-- 🔹 Cart Container -->
+ <div class="container cart-container">
+  <h2 class="cart-header"><i class="fas fa-shopping-cart"></i> Your Cart</h2>
+  <div id="cart-items"></div>
+
+  <div class="cart-total">
+    <h4>Total: <span id="cart-total">₹0</span></h4>
+    <button class="btn btn-checkout mt-2" id="checkout-btn">Proceed to Checkout</button>
+  </div>
+</div>
+
+<!-- Footer -->
+    <footer class="bg-primary text-white pt-5 pb-3 mt-5">
+        <div class="container">
+            <div class="row gy-4">
+                <div class="col-md-3">
+                    <h5 class="fw-bold mb-3">Online Shopping</h5>
+                    <p class="small">Your one-stop shop for all your needs. Quality products, fast delivery, and excellent customer service.</p>
+                    <div class="social-icons mt-3">
+                        <a href="#" class="text-white me-2"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="text-white me-2"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="text-white me-2"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="text-white me-2"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                
+                <div class="col-md-3">
+                    <h5 class="fw-bold mb-3">Quick Links</h5>
+                    <ul class="list-unstyled small">
+                        <li><a href="index.html" class="text-white text-decoration-none">Home</a></li>
+                        <li><a href="about.html" class="text-white text-decoration-none">About Us</a></li>
+                        <li><a href="#" class="text-white text-decoration-none">Products</a></li>
+                        <li><a href="#" class="text-white text-decoration-none">Special Offers</a></li>
+                        <li><a href="#" class="text-white text-decoration-none">New Arrivals</a></li>
+                        <li><a href="contact.html" class="text-white text-decoration-none">Contact Us</a></li>
+                    </ul>
+                </div>
+                
+                <div class="col-md-3">
+                    <h5 class="fw-bold mb-3">Customer Service</h5>
+                    <ul class="list-unstyled small">
+                        <li><a href="account.html" class="text-white text-decoration-none">My Account</a></li>
+                        <li><a href="cart.html" class="text-white text-decoration-none">Order Tracking</a></li>
+                        <li><a href="wishlist.html" class="text-white text-decoration-none">Wishlist</a></li>
+                        <li><a href="shipping.html" class="text-white text-decoration-none">Shipping Policy</a></li>
+                        <li><a href="returns.html" class="text-white text-decoration-none">Returns & Refunds</a></li>
+                        <li><a href="faq.html" class="text-white text-decoration-none">FAQ</a></li>
+                    </ul>
+                </div>
+                
+                <div class="col-md-3">
+                    <h5 class="fw-bold mb-3">Contact Info</h5>
+                    <ul class="list-unstyled small mb-3">
+                        <li class="mb-2"><i class="fas fa-map-marker-alt me-2"></i>Pantaloons (Eastern Mall, Ranchi)</li>
+                        <li class="mb-2"><i class="fas fa-phone me-2"></i>+91 234567890</li>
+                        <li class="mb-2"><i class="fas fa-envelope me-2"></i>info@onlineshopping.com</li>
+                    </ul>
+                    <form>
+                        <div class="mb-2">
+                            <input type="email" class="form-control form-control-sm" placeholder="Your email address">
+                        </div>
+                        <button type="submit" class="btn btn-light btn-sm w-100">Subscribe</button>
+                    </form>
+                </div>
+            </div>
+            <hr class="border-light my-4">
+            <div class="footer-bottom text-center small">
+                <p class="mb-0">&copy; 2025 Online Shopping. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+<script>
+// ✅ Update Navbar Cart Count
+function updateCartCount() {
+  const cart = JSON.parse(localStorage.getItem("cart")) || [];
+  const countEl = document.getElementById("cart-count");
+  const totalQuantity = cart.reduce((sum, item) => sum + item.qty, 0);
+  if (countEl) countEl.innerText = totalQuantity;
+}
+
+// ✅ Render Cart Items
+function renderCart() {
+  const cart = JSON.parse(localStorage.getItem("cart")) || [];
+  updateCartCount();
+
+  const container = document.getElementById("cart-items");
+  const totalElement = document.getElementById("cart-total");
+  const checkoutBtn = document.getElementById("checkout-btn");
+
+  if (!container || !totalElement) return;
+
+  container.innerHTML = "";
+  let total = 0;
+
+  if (cart.length === 0) {
+    container.innerHTML = `
+      <div class="p-5 text-center">
+        <img src="images/product-image.jpg" width="200" class="mb-3 rounded" alt="Empty Cart">
+        <p class="lead text-muted">Your cart is empty. Time to start shopping!</p>
+        <a href="index.html" class="btn btn-primary mt-3">Continue Shopping</a>
+      </div>
+    `;
+    totalElement.innerText = "₹0";
+    if (checkoutBtn) checkoutBtn.disabled = true;
+    return;
+  }
+
+  cart.forEach((item, index) => {
+    const itemSubtotal = item.price * item.qty;
+    total += itemSubtotal;
+    const imageSrc = item.image && typeof item.image === 'string' && item.image.trim() !== ""
+      ? item.image
+      : "images/product-image.jpg";
+
+    container.innerHTML += `
+      <div class="row align-items-center cart-item" data-index="${index}">
+        <div class="col-12 col-md-2 mb-2 mb-md-0">
+          <img src="${imageSrc}" alt="${item.name}" class="img-fluid rounded" onerror="this.onerror=null;this.src='images/product-image.jpg';">
+        </div>
+        <div class="col-12 col-md-3 cart-title">${item.name}</div>
+        <div class="col-6 col-md-2 cart-price">₹${item.price}</div>
+        <div class="col-6 col-md-3 cart-quantity">
+          <input type="number" min="1" value="${item.qty}" class="item-qty form-control" data-index="${index}">
+        </div>
+        <div class="col-12 col-md-2 text-md-end mt-2 mt-md-0">
+          <span class="fw-bold">₹${itemSubtotal.toLocaleString("en-IN")}</span>
+          <button class="btn btn-remove ms-3" data-index="${index}" title="Remove Item">
+            <i class="fas fa-trash"></i>
+          </button>
+        </div>
+      </div>
+    `;
+  });
+
+  totalElement.innerText = "₹" + total.toLocaleString("en-IN");
+  if (checkoutBtn) checkoutBtn.disabled = false;
+  attachEvents();
+}
+
+// ✅ Handle Quantity & Remove
+function attachEvents() {
+  document.querySelectorAll('.item-qty').forEach(input => {
+    input.addEventListener('change', function () {
+      let cart = JSON.parse(localStorage.getItem("cart")) || [];
+      cart[this.dataset.index].qty = Math.max(1, parseInt(this.value) || 1);
+      localStorage.setItem("cart", JSON.stringify(cart));
+      renderCart();
+    });
+  });
+
+  document.querySelectorAll('.btn-remove').forEach(button => {
+    button.addEventListener('click', function () {
+      let cart = JSON.parse(localStorage.getItem("cart")) || [];
+      cart.splice(this.dataset.index, 1);
+      localStorage.setItem("cart", JSON.stringify(cart));
+      renderCart();
+    });
+  });
+}
+
+// ✅ Checkout
+const checkoutBtn = document.getElementById("checkout-btn");
+if (checkoutBtn) {
+  checkoutBtn.addEventListener("click", () => {
+    const cart = JSON.parse(localStorage.getItem("cart")) || [];
+    if (cart.length === 0) return;
+
+    let orders = JSON.parse(localStorage.getItem("orders")) || [];
+    const orderId = Date.now();
+    const newOrder = {
+      id: orderId,
+      items: cart,
+      status: "Processing",
+      date: new Date().toLocaleString()
+    };
+    orders.push(newOrder);
+    localStorage.setItem("orders", JSON.stringify(orders));
+    localStorage.removeItem("cart");
+
+    updateCartCount();
+    alert("✅ Order placed successfully! Redirecting to account...");
+    window.location.href = "account.html";
+  });
+}
+
+// ✅ Initialize
+document.addEventListener("DOMContentLoaded", () => {
+  updateCartCount();
+  renderCart();
+});
+</script>
+
+</body>
+</html>

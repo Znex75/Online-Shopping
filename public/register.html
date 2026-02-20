@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Register - Online Shopping</title>
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/register.css">
+</head>
+
+<body>
+  <!-- Top Header -->
+  <div class="top-header py-2 border-bottom bg-white">
+    <div class="container d-flex justify-content-between align-items-center">
+      <div class="social-icons">
+        <a href="https://www.facebook.com" class="text-muted me-3"><i class="fab fa-facebook-f"></i></a>
+        <a href="https://www.twitter.com" class="text-muted me-3"><i class="fab fa-twitter"></i></a>
+        <a href="https://www.instagram.com" class="text-muted me-3"><i class="fab fa-instagram"></i></a>
+        <a href="https://www.linkedin.com" class="text-muted me-3"><i class="fab fa-linkedin-in"></i></a>
+        <a href="https://www.youtube.com" class="text-muted"><i class="fab fa-youtube"></i></a>
+      </div>
+      <div class="contact-info small">
+        <a href="mailto:info@onlineshopping.com" class="text-muted me-3"><i
+            class="fas fa-envelope me-1"></i>info@onlineshopping.com</a>
+        <a href="tel:+919999999999" class="text-muted"><i class="fas fa-phone me-1"></i>+91 99999 99999</a>
+      </div>
+    </div>
+  </div>
+
+
+
+
+
+
+  <!-- Header -->
+  <div class="top-header py-2 border-bottom bg-white">
+    <div class="container d-flex justify-content-between align-items-center">
+      <div class="d-flex align-items-center gap-2">
+        <img src="https://cdn-icons-png.flaticon.com/512/1170/1170678.png" alt="Logo" style="height:40px;">
+        <span
+          style="font-size:2rem; font-weight:600; letter-spacing:2px; color:#222; font-family:'Segoe UI',sans-serif;">Online
+          Shopping</span>
+      </div>
+      <div>
+        <a href="login.html" class="btn btn-primary btn-sm ">Login</a>
+        <a href="register.html" class="btn btn-primary btn-sm">Register</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Register Form -->
+  <section class="register-section py-5">
+    <div class="container">
+      <div class="row justify-content-center">
+        <div class="col-md-7 col-lg-6">
+          <div class="register-card p-4 border rounded shadow-sm bg-white">
+            <h2 class="text-center text-primary fw-bold mb-4">Create an Account</h2>
+
+            <form action="#" method="POST" class="register-form">
+              <div class="form-group mb-3">
+                <label for="name" class="form-label">Full Name</label>
+                <div class="input-group">
+                  <span class="input-group-text"><i class="fas fa-user"></i></span>
+                  <input type="text" class="form-control" id="name" placeholder="Enter your full name" required>
+                </div>
+              </div>
+
+              <div class="form-group mb-3">
+                <label for="email" class="form-label">Email Address</label>
+                <div class="input-group">
+                  <span class="input-group-text"><i class="fas fa-envelope"></i></span>
+                  <input type="email" class="form-control" id="email" placeholder="Enter your email" required>
+                </div>
+              </div>
+
+              <div class="form-group mb-3">
+                <label for="phone" class="form-label">Phone Number</label>
+                <div class="input-group">
+                  <span class="input-group-text"><i class="fas fa-phone"></i></span>
+                  <input type="tel" class="form-control" id="phone" placeholder="Enter your phone" required>
+                </div>
+              </div>
+
+              <div class="form-group mb-3">
+                <label for="password" class="form-label">Password</label>
+                <div class="input-group">
+                  <span class="input-group-text"><i class="fas fa-lock"></i></span>
+                  <input type="password" class="form-control" id="password" placeholder="Enter your password" required>
+                </div>
+              </div>
+
+              <div class="form-group mb-3">
+                <label for="confirm-password" class="form-label">Confirm Password</label>
+                <div class="input-group">
+                  <span class="input-group-text"><i class="fas fa-check"></i></span>
+                  <input type="password" class="form-control" id="confirm-password" placeholder="Re-enter your password"
+                    required>
+                </div>
+              </div>
+
+              <button type="submit" class="btn btn-primary w-100 py-2 mb-3">
+                <i class="fas fa-user-plus me-2"></i>Register
+              </button>
+
+              <div class="text-center">
+                <p class="mb-0">Already have an account? <a href="login.html" class="text-decoration-none">Login
+                    here</a></p>
+              </div>
+            </form>
+
+            <hr class="my-4">
+
+            <div class="social-login text-center">
+              <p class="text-muted mb-3">Or sign in with</p>
+              <div class="d-flex gap-2 justify-content-center">
+                <a href="https://www.Gmail.com" class="btn btn-outline-danger btn-sm">
+                  <i class="fas fa-envelope me-1"></i> Gmail
+                </a>
+
+                <a href="https://www.facebook.com" class="btn btn-outline-primary btn-sm">
+                  <i class="fab fa-facebook-f me-1"></i> Facebook
+                </a>
+                <a href="https://www.twitter.com" class="btn btn-outline-info btn-sm">
+                  <i class="fab fa-twitter me-1"></i> Twitter
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+  <script type="module" src="js/firebase-register.js"></script>
+  <style>
+    /* Register Page Specific Styles */
+.register-section {
+    min-height: 80vh;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    display: flex;
+    align-items: center;
+}
+.register-card {
+    border: none !important;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08) !important;
+    border-radius: 12px !important;
+    overflow: hidden;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.register-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.12) !important;
+}
+
+.register-card h2 {
+    position: relative;
+    padding-bottom: 15px;
+}
+
+.register-card h2:after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 60px;
+    height: 3px;
+    background: linear-gradient(to right, #007bff, #0056b3);
+    border-radius: 3px;
+}
+
+.form-group {
+    margin-bottom: 1.5rem;
+}
+
+.form-label {
+    font-weight: 500;
+    margin-bottom: 0.5rem;
+    color: #495057;
+}
+
+.input-group {
+    border-radius: 8px;
+    overflow: hidden;
+    transition: all 0.3s ease;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+}
+
+.input-group:focus-within {
+    box-shadow: 0 0 0 0.2rem rgba(0, 123, 255, 0.15);
+    transform: translateY(-2px);
+}
+
+.input-group-text {
+    background-color: #f8f9fa;
+    border: none;
+    border-right: 1px solid #e9ecef;
+    color: #6c757d;
+    padding: 0.75rem 1rem;
+}
+
+.form-control {
+    border: none;
+    padding: 0.75rem 1rem;
+    box-shadow: none;
+}
+
+.form-control:focus {
+    box-shadow: none;
+}
+
+
+
+.btn-primary:hover {
+    background: linear-gradient(to right, #0069d9, #004a9f);
+    transform: translateY(-2px);
+    box-shadow: 0 6px 12px rgba(0, 123, 255, 0.4);
+}
+
+.btn-primary:active {
+    transform: translateY(0);
+    box-shadow: 0 4px 8px rgba(0, 123, 255, 0.3);
+}
+
+.social-login .btn {
+    border-radius: 8px;
+    padding: 0.5rem 1rem;
+    transition: all 0.3s ease;
+    font-weight: 500;
+}
+
+.social-login .btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.text-muted {
+    font-size: 0.9rem;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .register-card {
+        padding: 1.5rem !important;
+    }
+    
+    .social-login .d-flex {
+        flex-direction: column;
+        gap: 0.5rem !important;
+    }
+    
+    .social-login .btn {
+        width: 100%;
+    }
+}
+
+/* Animation for form elements */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.form-group {
+    animation: fadeIn 0.5s ease forwards;
+}
+
+.form-group:nth-child(1) { animation-delay: 0.1s; }
+.form-group:nth-child(2) { animation-delay: 0.2s; }
+.form-group:nth-child(3) { animation-delay: 0.3s; }
+.form-group:nth-child(4) { animation-delay: 0.4s; }
+.form-group:nth-child(5) { animation-delay: 0.5s; }
+  </style>
+</body>
+
+</html>

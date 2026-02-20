@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Account Settings - MyShop</title>
+
+  <!-- Bootstrap 5 -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+
+  <style>
+    body {
+      background: #f8f9fa;
+      font-family: 'Segoe UI', sans-serif;
+    }
+
+    .navbar {
+      background: #2036b4;
+    }
+    .navbar-brand {
+      font-weight: bold;
+      color: #fff !important;
+      font-size: 1.4rem;
+    }
+    .navbar-nav .nav-link {
+      color: #fff !important;
+      margin-right: 15px;
+      transition: 0.3s;
+    }
+    .navbar-nav .nav-link:hover {
+      color: #ffcc00 !important;
+    }
+
+    .settings-container {
+      max-width: 1000px;
+      margin: 90px auto 40px;
+    }
+    .card {
+      border-radius: 15px;
+    }
+  </style>
+</head>
+<body>
+  <!-- Navigation -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-primary shadow-sm sticky-top">
+    <div class="container">
+      <a class="navbar-brand fw-bold d-lg-none" href="index.html">
+        <i class="fas fa-shopping-bag me-2"></i>
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavDropdown">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse py-2" id="navbarNavDropdown">
+        <a class="navbar-brand fw-bold d-none d-lg-block me-4" href="index.html">
+          <i class="fas fa-shopping-bag me-2"></i>
+        </a>
+       <ul class="navbar-nav me-auto mb-2 mb-lg-0 gap-lg-2">
+          <li class="nav-item">
+            <a class="nav-link" href="index.html"><i class="fas fa-home me-1"></i>Home</a>
+          </li>
+           <li class="nav-item"><a class="nav-link" href="men.html">Men</a></li>
+          <li class="nav-item"><a class="nav-link" href="women.html">Women</a></li>
+          <li class="nav-item"><a class="nav-link" href="footwear.html">Footwear</a></li>
+          <li class="nav-item"><a class="nav-link" href="accessories.html">Accessories</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact Us</a></li>
+        </ul>
+
+        <!-- Search + Cart -->
+        <form class="d-flex me-3" role="search">
+          <input class="form-control rounded-pill me-2" type="search" placeholder="Search products...">
+          <button class="btn btn-light rounded-pill" type="submit"><i class="fas fa-search"></i></button>
+        </form>
+        <a href="cart.html" class="btn btn-outline-light position-relative me-2">
+          <i class="fas fa-shopping-cart"></i>
+          <span id="cart-count" class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger" style="font-size:0.7rem;">0</span>
+        </a>
+        <a href="account.html" class="btn btn-light d-none d-lg-inline"><i class="fas fa-user"></i></a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Settings -->
+  <div class="container settings-container">
+    <h3 class="mb-4 fw-bold text-primary"><i class="fa fa-cog me-2"></i> Account Settings</h3>
+
+    <!-- Change Password -->
+    <div class="card mb-4">
+      <div class="card-header bg-primary text-white"><i class="fa fa-key me-2"></i> Change Password</div>
+      <div class="card-body">
+        <form>
+          <div class="mb-3">
+            <label class="form-label">Current Password</label>
+            <input type="password" class="form-control" placeholder="Enter current password">
+          </div>
+          <div class="mb-3">
+            <label class="form-label">New Password</label>
+            <input type="password" class="form-control" placeholder="Enter new password">
+          </div>
+          <div class="mb-3">
+            <label class="form-label">Confirm New Password</label>
+            <input type="password" class="form-control" placeholder="Confirm new password">
+          </div>
+          <button type="submit" class="btn btn-primary"><i class="fa fa-save me-2"></i>Update Password</button>
+        </form>
+      </div>
+    </div>
+
+    <!-- Notification Preferences -->
+    <div class="card mb-4">
+      <div class="card-header bg-primary text-white"><i class="fa fa-bell me-2"></i> Notifications</div>
+      <div class="card-body">
+        <div class="form-check form-switch">
+          <input class="form-check-input" type="checkbox" id="emailNotify" checked>
+          <label class="form-check-label" for="emailNotify">Email Notifications</label>
+        </div>
+        <div class="form-check form-switch mt-2">
+          <input class="form-check-input" type="checkbox" id="smsNotify">
+          <label class="form-check-label" for="smsNotify">SMS Notifications</label>
+        </div>
+        <div class="form-check form-switch mt-2">
+          <input class="form-check-input" type="checkbox" id="pushNotify" checked>
+          <label class="form-check-label" for="pushNotify">Push Notifications</label>
+        </div>
+      </div>
+    </div>
+
+    <!-- Privacy -->
+    <div class="card mb-4">
+      <div class="card-header bg-primary text-white"><i class="fa fa-shield-alt me-2"></i> Privacy</div>
+      <div class="card-body">
+        <div class="form-check">
+          <input class="form-check-input" type="checkbox" id="profileVisibility" checked>
+          <label class="form-check-label" for="profileVisibility">Make my profile visible to others</label>
+        </div>
+        <div class="form-check mt-2">
+          <input class="form-check-input" type="checkbox" id="activityStatus">
+          <label class="form-check-label" for="activityStatus">Show my activity status</label>
+        </div>
+      </div>
+    </div>
+
+    <!-- Payment Methods -->
+<div class="card mb-4" id="payment">
+  <div class="card-header bg-primary text-white">
+    <i class="fa fa-credit-card me-2"></i> Payment Methods
+  </div>
+  <div class="card-body">
+    <ul id="cardList" class="list-unstyled mb-3"></ul>
+    <button class="btn btn-outline-primary btn-sm" data-bs-toggle="modal" data-bs-target="#cardModal">
+      <i class="fa fa-plus me-2"></i>Add New Card
+    </button>
+  </div>
+</div>
+
+<!-- 💳 Add/Edit Card Modal -->
+<div class="modal fade" id="cardModal" tabindex="-1">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <form id="cardForm">
+        <div class="modal-header">
+          <h5 class="modal-title">Add / Edit Card</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+        </div>
+        <div class="modal-body">
+          <input type="hidden" id="editCardIndex">
+          <div class="mb-3">
+            <label class="form-label">Card Number</label>
+            <input type="text" class="form-control" id="cardNumber" maxlength="16" required>
+          </div>
+          <div class="mb-3">
+            <label class="form-label">Card Holder</label>
+            <input type="text" class="form-control" id="cardHolder" required>
+          </div>
+          <div class="row">
+            <div class="col-md-6 mb-3">
+              <label class="form-label">Expiry (MM/YY)</label>
+              <input type="text" class="form-control" id="cardExpiry" maxlength="5" required>
+            </div>
+            <div class="col-md-6 mb-3">
+              <label class="form-label">Type</label>
+              <select class="form-select" id="cardType">
+                <option value="Visa">Visa</option>
+                <option value="MasterCard">MasterCard</option>
+                <option value="Amex">Amex</option>
+                <option value="Rupay">Rupay</option>
+              </select>
+            </div>
+          </div>
+        </div>
+        <div class="modal-footer">
+          <button type="submit" class="btn btn-primary">
+            <i class="fa fa-save me-2"></i>Save Card
+          </button>
+        </div>
+      </form>
+    </div>
+  </div>
+</div>
+
+<!-- Danger Zone -->
+<div class="card mb-4">
+  <div class="card-header bg-danger text-white">
+    <i class="fa fa-exclamation-triangle me-2"></i> Danger Zone
+  </div>
+  <div class="card-body">
+    <button class="btn btn-outline-danger btn-sm">
+      <i class="fa fa-trash me-2"></i>Delete Account
+    </button>
+  </div>
+</div>
+
+
+
+
+  <script>
+  function updateCartCount() {
+    const cart = JSON.parse(localStorage.getItem("cart")) || [];
+    const cartCount = document.getElementById("cart-count");
+    if (cartCount) {
+      cartCount.innerText = cart.length;
+    }
+  }
+
+  // Run when page loads
+  updateCartCount();
+</script>
+
+
+
+<script>
+  // ✅ Load saved cards
+  let cards = JSON.parse(localStorage.getItem("cards")) || [
+    { number: "**** **** **** 4321", holder: "Aryan Raj", expiry: "12/28", type: "Visa" }
+  ];
+
+  function maskCard(num) {
+    return "**** **** **** " + num.slice(-4);
+  }
+
+  function renderCards() {
+    const list = document.getElementById("cardList");
+    list.innerHTML = "";
+    cards.forEach((c, i) => {
+      list.innerHTML += `
+        <li class="mb-2">
+          <strong>${c.type}:</strong> ${c.number} (${c.holder}) - Exp: ${c.expiry}
+          <button class="btn btn-sm btn-outline-secondary ms-2" onclick="editCard(${i})">
+            <i class="fa fa-edit"></i>
+          </button>
+          <button class="btn btn-sm btn-outline-danger ms-1" onclick="deleteCard(${i})">
+            <i class="fa fa-trash"></i>
+          </button>
+        </li>
+      `;
+    });
+    localStorage.setItem("cards", JSON.stringify(cards));
+  }
+
+  // ✅ Add / Edit card
+  document.getElementById("cardForm").addEventListener("submit", function (e) {
+    e.preventDefault();
+    const num = document.getElementById("cardNumber").value;
+    const holder = document.getElementById("cardHolder").value;
+    const expiry = document.getElementById("cardExpiry").value;
+    const type = document.getElementById("cardType").value;
+    const editIndex = document.getElementById("editCardIndex").value;
+
+    const masked = maskCard(num);
+
+    if (editIndex !== "") {
+      cards[editIndex] = { number: masked, holder, expiry, type };
+    } else {
+      cards.push({ number: masked, holder, expiry, type });
+    }
+
+    renderCards();
+    bootstrap.Modal.getInstance(document.getElementById("cardModal")).hide();
+    this.reset();
+    document.getElementById("editCardIndex").value = "";
+  });
+
+  // ✅ Edit card
+  function editCard(i) {
+    document.getElementById("editCardIndex").value = i;
+    document.getElementById("cardHolder").value = cards[i].holder;
+    document.getElementById("cardExpiry").value = cards[i].expiry;
+    document.getElementById("cardType").value = cards[i].type;
+    // cannot unmask full number, but allow new one
+    new bootstrap.Modal(document.getElementById("cardModal")).show();
+  }
+
+  // ✅ Delete card
+  function deleteCard(i) {
+    if (confirm("Delete this card?")) {
+      cards.splice(i, 1);
+      renderCards();
+    }
+  }
+
+  // Initial render
+  renderCards();
+</script>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

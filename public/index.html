@@ -1,0 +1,1348 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Online Shopping - Your One Stop Shop</title>
+ <!-- Bootstrap CSS CDN -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Font Awesome CSS CDN -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <!-- Google Fonts: Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+ <!-- Swiper CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.css" />
+  <!-- Custom CSS -->
+  <link rel="stylesheet" type="text/css" href="css/styles.css">
+
+</head>
+<body>
+<!-- Minimal Top Header: Social & Contact -->
+    <div class="top-header py-2 border-bottom bg-white">
+        <div class="container d-flex justify-content-between align-items-center">
+            <div class="social-icons">
+                <a href="https://www.facebook.com" class="text-muted me-3"><i class="fab fa-facebook-f"></i></a>
+                <a href="https://www.twitter.com" class="text-muted me-3"><i class="fab fa-twitter"></i></a>
+                <a href="https://www.instagram.com" class="text-muted me-3"><i class="fab fa-instagram"></i></a>
+                <a href="https://www.linkedin.com" class="text-muted me-3"><i class="fab fa-linkedin-in"></i></a>
+                <a href="https://www.youtube.com" class="text-muted"><i class="fab fa-youtube"></i></a>
+            </div>
+            <div class="contact-info small">
+                <a href="mailto:info@onlineshopping.com" class="text-muted me-3"><i class="fas fa-envelope me-1"></i>info@onlineshopping.com</a>
+                <a href="tel:+919999999999" class="text-muted"><i class="fas fa-phone me-1"></i>+91 99999 99999</a>
+            </div>
+        </div>
+    </div>
+    <!-- Minimalistic Header - Logo and Login -->
+    <header class="main-header py-3 bg-white border-bottom">
+        <div class="container d-flex justify-content-between align-items-center">
+            <!-- Logo & Minimalistic Title -->
+            <div class="d-flex align-items-center gap-2">
+                
+                <img src="https://cdn-icons-png.flaticon.com/512/1170/1170678.png" alt="Logo" style="height:40px; width:auto;">
+               
+                <span style="font-size:2rem; font-weight:600; letter-spacing:2px; color:#222; font-family:'Segoe UI',sans-serif;">Online Shopping</span>
+            </div>
+            <!-- Login/Register -->
+            <div>
+                <a href="login.html" class="btn btn-outline-primary btn-sm me-2">Login</a>
+                <a href="register.html" class="btn btn-primary btn-sm">Register</a>
+            </div>
+        </div>
+    </header> 
+    <!-- Navigation -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-primary shadow-sm sticky-top">
+    <div class="container">
+      <a class="navbar-brand fw-bold d-lg-none" href="#">
+        <i class="fas fa-shopping-bag me-2"></i>
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavDropdown">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse py-2" id="navbarNavDropdown">
+        <a class="navbar-brand fw-bold d-none d-lg-block me-4" href="index.html">
+          <i class="fas fa-shopping-bag me-2"></i>
+        </a>
+        <ul class="navbar-nav me-auto mb-2 mb-lg-0 gap-lg-2">
+          <li class="nav-item">
+            <a class="nav-link active" href="index.html"><i class="fas fa-home me-1"></i>Home</a>
+          </li>
+          <li class="nav-item"><a class="nav-link" href="men.html">Men</a></li>
+          <li class="nav-item"><a class="nav-link" href="women.html">Women</a></li>
+          <li class="nav-item"><a class="nav-link" href="footwear.html">Footwear</a></li>
+          <li class="nav-item"><a class="nav-link" href="accessories.html">Accessories</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact Us</a></li>
+        </ul>
+
+        <!-- Search + Cart -->
+        <form class="d-flex me-3" role="search">
+          <input class="form-control rounded-pill me-2" type="search" placeholder="Search products...">
+          <button class="btn btn-light rounded-pill" type="submit"><i class="fas fa-search"></i></button>
+        </form>
+        <a href="cart.html" class="btn btn-outline-light position-relative me-2">
+          <i class="fas fa-shopping-cart"></i>
+          <span id="cart-count" class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger" style="font-size:0.7rem;">0</span>
+        </a>
+        <a href="account.html" class="btn btn-light d-none d-lg-inline"><i class="fas fa-user"></i></a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Swiper Main Banner (Billboard Style) -->
+  <section>
+    <div class="slider-container">
+        <div class="slider" id="slider">
+            <!-- Slide 1 -->
+            <div class="slide slide-1">
+                <div class="slide-overlay"></div>
+                <div class="slide-content">
+                    <h1>women fashion collection</h1>
+                    <p>Discover our latest fashion trends with up to 50% off on selected women's dresses, tops, and accessories. Style meets comfort in our exclusive summer lineup.</p>
+                    <a href="women.html" class="cta-button">Shop Now</a>
+                </div>
+            </div>
+
+            <!-- Slide 2 -->
+            <div class="slide slide-2">
+                <div class="slide-overlay"></div>
+                <div class="slide-content">
+                    <h1>winter sweater and hoodie</h1>
+                    <p>Upgrade your wardrobe with our comfortable and winter sweater and hoodies, perfect for any casual occasion.</p>
+                    <a href="women.html" class="cta-button">Shop Now</a>
+                </div>
+            </div>
+
+            <!-- Slide 3 -->
+            <div class="slide slide-3">
+                <div class="slide-overlay"></div>
+                <div class="slide-content">
+                    <h1>T-Shirt</h1>
+                    <p>Discover our range of comfortable and stylish T-shirts, perfect for everyday wear.</p>
+                    <a href="men.html" class="cta-button">Shop T-Shirts</a>
+                </div>
+            </div>
+
+            <!-- Slide 4 -->
+            <div class="slide slide-4">
+                <div class="slide-overlay"></div>
+                <div class="slide-content">
+                    <h1>men Blazers</h1>
+                    <p>Elevate your style with our collection of men's blazers, perfect for any occasion.</p>
+                    <a href="men.html" class="cta-button">Shop Blazers</a>
+                </div>
+            </div>
+
+            <!-- Slide 5 -->
+            <div class="slide slide-5">
+                <div class="slide-overlay"></div>
+                <div class="slide-content">
+                    <h1>winter Jacket</h1>
+                    <p>Upgrade your wardrobe with our stylish jacket, perfect for city style looks.</p>
+                    <a href="women.html" class="cta-button">Shop jacket</a>
+                </div>
+            </div>
+        </div>
+        <!-- Navigation Dots -->
+        <div class="slider-nav">
+            <div class="nav-dot active" data-slide="0"></div>
+            <div class="nav-dot" data-slide="1"></div>
+            <div class="nav-dot" data-slide="2"></div>
+            <div class="nav-dot" data-slide="3"></div>
+            <div class="nav-dot" data-slide="4"></div>
+        </div>
+
+        <!-- Arrow Navigation -->
+        <div class="swiper-button-prev" id="prevBtn" aria-label="Previous Slide"></div>
+        <div class="swiper-button-next" id="nextBtn" aria-label="Next Slide"></div>
+        <div class="swiper-pagination"></div>
+
+        <!-- Progress Bar -->
+        <div class="progress-bar" id="progressBar"></div>
+    </div>
+    </section>
+    <style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  font-family: "Arial", sans-serif;
+  overflow-x: hidden;
+}
+
+/* SLIDER CONTAINER */
+.slider-container {
+  position: relative;
+  width: 100%;
+  height: 100vh;
+  overflow: hidden;
+}
+.slider {
+  display: flex;
+  width: 500%;
+  height: 100%;
+  transition: transform 0.8s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+}
+.slide {
+  width: 20%;
+  height: 100%;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  filter: brightness(1.1) saturate(1.1);
+  transition: transform 5s ease, filter 0.5s ease;
+}
+.slide:hover {
+  transform: scale(1.05);
+  filter: brightness(1.2) saturate(1.2) contrast(1.1);
+}
+
+/* HIGH QUALITY BACKGROUNDS */
+.slide-1 {
+  background-image: url("images/Clothing Review.png");
+}
+.slide-2 {
+  background-image: url("https://images.unsplash.com/photo-1556905055-8f358a7a47b2");
+}
+.slide-3 {
+  background-image: url("https://images.unsplash.com/photo-1503341455253-b2e723bb3dbb");
+}
+.slide-4 {
+  background-image: url("https://images.unsplash.com/photo-1507679799987-c73779587ccf");
+}
+.slide-5 {
+  background-image: url("https://images.unsplash.com/photo-1517841905240-472988babdf9");
+}
+
+/* OVERLAY */
+.slide-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(to bottom right, rgba(0, 0, 0, 0.55), rgba(0, 0, 0, 0.25));
+  z-index: 1;
+}
+
+/* SLIDE CONTENT */
+.slide-content {
+  position: relative;
+  z-index: 2;
+  text-align: right;
+  color: white;
+  max-width: 800px;
+  padding: 0 40px 60px 20px;
+  position: absolute;
+  bottom: 0;
+  right: 0;
+  animation: slideInUp 1s ease-out;
+}
+.slide-content h1 {
+  font-size: clamp(2rem, 5vw, 4rem);
+  font-weight: 700;
+  margin-bottom: 1rem;
+  text-shadow: 3px 3px 6px rgba(0, 0, 0, 0.8);
+  line-height: 1.2;
+}
+.slide-content p {
+  font-size: clamp(1rem, 2vw, 1.4rem);
+  margin-bottom: 2rem;
+  opacity: 0.95;
+  line-height: 1.6;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.7);
+}
+
+/* BUTTON */
+.cta-button {
+  display: inline-block;
+  padding: 15px 40px;
+  background: linear-gradient(135deg,#5f5e5e, #a7a6a6);
+  color: white;
+  text-decoration: none;
+  border-radius: 50px;
+  font-weight: 600;
+  font-size: 1.1rem;
+  transition: all 0.3s ease;
+  backdrop-filter: blur(15px);
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+}
+.cta-button:hover {
+  background: linear-gradient(135deg, #5f5e5e, #a7a6a6);
+  transform: translateY(-5px) scale(1.05);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.4);
+}
+
+/* NAVIGATION DOTS */
+.slider-nav {
+  position: absolute;
+  bottom: 30px;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  gap: 15px;
+  z-index: 10;
+}
+.nav-dot {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.5);
+  cursor: pointer;
+  transition: all 0.3s ease;
+  border: 2px solid transparent;
+}
+.nav-dot.active {
+  background: white;
+  transform: scale(1.2);
+  box-shadow: 0 0 8px rgba(255, 255, 255, 0.8);
+}
+
+/* ARROWS */
+.arrow {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background: rgba(255, 255, 255, 0.15);
+  color: white;
+  font-size: 2rem;
+  padding: 15px 20px;
+  cursor: pointer;
+  border-radius: 50%;
+  transition: all 0.3s ease;
+  backdrop-filter: blur(10px);
+  z-index: 10;
+}
+.arrow:hover {
+  background: rgba(255, 255, 255, 0.3);
+  transform: scale(1.1) translateY(-50%);
+}
+.arrow-left {
+  left: 30px;
+}
+.arrow-right {
+  right: 30px;
+}
+
+/* PROGRESS BAR */
+.progress-bar {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  height: 4px;
+  background: rgba(255, 255, 255, 0.8);
+  z-index: 10;
+  transition: width 0.1s linear;
+}
+
+/* ANIMATION */
+@keyframes slideInUp {
+  from {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+</style>
+  
+
+  <!-- Special Offers Section -->
+  <section class="special-offers-section py-5 bg-light">
+      <div class="container">
+        <h2 class="text-center mb-4 fw-bold text-primary">Special Offers</h2>
+        <p class="text-center text-muted mb-5" style="max-width:500px; margin:auto;">
+          Grab the best deals on your favorite products. Limited time offers on t-Shirts and more!
+        </p>
+        <div class="row g-4 justify-content-center">
+
+          <div class="col-md-6 col-lg-4">
+            <div class="offer-card">
+              <img src="images/ran 1.png" alt="Abstract background for T-Shirts offer" class="offer-card-bg">
+              <div class="offer-card-content">
+                <img src="https://placehold.co/100x100/ffffff/4a4e69?text=Icon" alt="Electronics" class="offer-card-icon">
+                <p class="offer-card-title">Up to 50% Off on T-Shirts</p>
+                <p class="offer-card-description">Save big on top  T-Shirts. Limited time only!</p>
+                <a href="men.html" class="btn btn-outline-light">Shop Now</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-4">
+            <div class="offer-card">
+              <img src="images/ran 2.png" alt="Abstract background for fashion offer" class="offer-card-bg">
+              <div class="offer-card-content">
+                <img src="https://placehold.co/100x100/ffffff/bde0fe?text=Icon" alt="Fashion" class="offer-card-icon">
+                <p class="offer-card-title">Fashion Clearance Sale</p>
+                <p class="offer-card-description">Trendy styles at unbeatable prices. Hurry, while stocks last!</p>
+                <a href="women.html" class="btn btn-outline-light">Shop Now</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-4">
+            <div class="offer-card">
+              <img src="images/ran 3.png" alt="Abstract background for home essentials offer" class="offer-card-bg">
+              <div class="offer-card-content">
+                <img src="https://placehold.co/100x100/ffffff/006d77?text=Icon" alt="Home Essentials" class="offer-card-icon">
+                <p class="offer-card-title">Shoes BOGO Offer</p>
+                <p class="offer-card-description">Buy one, get one free on select Shoes </p>
+                <a href="footwear.html" class="btn btn-outline-light">Shop Now</a>
+              </div>
+            </div>
+          </div>
+          
+        </div>
+      </div>
+    </section>
+
+  <!-- Product Auto Scroll Section -->
+  <section class="py-5">
+    <div class="container">
+      <h2 class="text-center fw-bold mb-5 text-primary">Featured Products</h2>
+
+      <!-- Swiper container -->
+      <div class="swiper mySwiper">
+        <div class="swiper-wrapper">
+
+          <!-- Product Card 1 -->
+          <div class="swiper-slide">
+            <div class="card product-card text-center">
+              <img src="images/product-item3.jpg" alt="Men's shirt and pants">
+              <div class="card-body">
+                <h6 class="fw-semibold">Men's shirt and pants</h6>
+                <p class="text-success fw-bold">₹999</p>
+               <button class="btn btn-primary w-100 mt-2  add-to-cart" data-name="Deals" data-price="0">Add to Cart </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Product Card 2 -->
+          <div class="swiper-slide">
+            <div class="card product-card text-center">
+              <img src="images/product-item4.jpg" alt="Women's shirt and pants">
+              <div class="card-body">
+                <h6 class="fw-semibold">Women's shirt and pants</h6>
+                <p class="text-success fw-bold">₹1,499</p>
+                <button class="btn btn-primary w-100 mt-2 add-to-cart" data-name="Deals" data-price="0">Add to Cart </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Product Card 3 -->
+          <div class="swiper-slide">
+            <div class="card product-card text-center">
+              <img src="images/kids 1.png" alt="Kids shirt and pants">
+              <div class="card-body">
+                <h6 class="fw-semibold">Kids shirt and pants</h6>
+                <p class="text-success fw-bold">₹799</p>
+                <button class="btn btn-primary w-100 mt-2 add-to-cart" data-name="Deals" data-price="0">Add to Cart </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Product Card 4 -->
+          <div class="swiper-slide">
+            <div class="card product-card text-center">
+              <img src="images/selling-products17.jpg" alt="woodey">
+              <div class="card-body">
+                <h6 class="fw-semibold">woodey</h6>
+                <p class="text-success fw-bold">₹999</p>
+                <button class="btn btn-primary w-100 mt-2 add-to-cart" data-name="Deals" data-price="0">Add to Cart </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Product Card 5 -->
+          <div class="swiper-slide">
+            <div class="card product-card text-center">
+              <img src="images/selling-products18.jpg" alt="women woodey">
+              <div class="card-body">
+                <h6 class="fw-semibold">women woodey</h6>
+                <p class="text-success fw-bold">₹499</p>
+                <button class="btn btn-primary w-100 mt-2 add-to-cart" data-name="Deals" data-price="0">Add to Cart </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+<!-- Featured Collections Section -->
+  <section class="featured-collections py-5">
+    <h2 class="text-center mb-4 fw-bold text-primary">Featured Collections</h2>
+    <p class="text-center text-muted mb-5" style="max-width:500px; margin:auto;">
+      Discover top categories and trending picks. Find everything you need for your style, home, and lifestyle!
+    </p>
+
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-12 col-lg-6">
+          <div class="collection-card card h-100 position-relative overflow-hidden rounded-3 shadow-lg border-0">
+            <img src="images/show 3.jpg" alt="A person wearing a casual leather jacket." class="card-img h-100 w-100 object-fit-cover">
+            <div class="card-img-overlay d-flex flex-column justify-content-center align-items-end p-4 p-lg-5">
+              <div class="text-end w-100 w-lg-75">
+                <p class="text-uppercase text-white-50 fw-medium mb-2 small">Casual Collection</p>
+                <h3 class="fw-bold mb-3 text-white">Leather <br> Jacket.</h3>
+                <p class="text-white-50 mb-4 d-none d-lg-block">
+                  Elevate your style with our premium leather jackets. Perfect for any occasion.
+                </p>
+                <a href="#" class="btn btn-outline-light btn-sm d-inline-flex align-items-center">
+                  <span class="me-2">Shop Collection</span>
+                  <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="currentColor" class="bi bi-arrow-right" viewBox="0 0 16 16">
+                    <path fill-rule="evenodd" d="M4 8a.5.5 0 0 1 .5-.5h5.793L8.146 5.354a.5.5 0 1 1 .708-.708l3 3a.5.5 0 0 1 0 .708l-3 3a.5.5 0 0 1-.708-.708L10.293 8.5H4.5A.5.5 0 0 1 4 8"/>
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-12 col-lg-6 d-flex flex-column gap-4">
+          <div class="collection-card card position-relative overflow-hidden rounded-3 shadow-lg border-0 h-100" style="min-height:280px;">
+            <img src="images/collection-item3.jpg" alt="A pair of white and red sports shoes." class="card-img h-100 w-100 object-fit-cover">
+            <div class="card-img-overlay d-flex flex-column justify-content-end p-4">
+              <p class="text-uppercase text-white-50 fw-medium mb-1 small">Basic Collection</p>
+              <h3 class="fw-bold mb-2 text-white">Basic <br> Shoes.</h3>
+              <a href="#" class="btn btn-outline-light btn-sm d-inline-flex align-items-center">
+                <span class="me-2">Shop Collection</span>
+                <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="currentColor" class="bi bi-arrow-right" viewBox="0 0 16 16">
+                    <path fill-rule="evenodd" d="M4 8a.5.5 0 0 1 .5-.5h5.793L8.146 5.354a.5.5 0 1 1 .708-.708l3 3a.5.5 0 0 1 0 .708l-3 3a.5.5 0 0 1-.708-.708L10.293 8.5H4.5A.5.5 0 0 1 4 8"/>
+                </svg>
+              </a>
+            </div>
+          </div>
+          <div class="collection-card card position-relative overflow-hidden rounded-3 shadow-lg border-0 h-100" style="min-height:280px;">
+            <img src="images/collection-item2.jpg" alt="A person wearing a woolen hat." class="card-img h-100 w-100 object-fit-cover">
+            <div class="card-img-overlay d-flex flex-column justify-content-end p-4">
+              <p class="text-uppercase text-white-50 fw-medium mb-1 small">Best Selling</p>
+              <h3 class="fw-bold mb-2 text-white">Woolen <br> Hat.</h3>
+              <a href="#" class="btn btn-outline-light btn-sm d-inline-flex align-items-center">
+                <span class="me-2">Shop Collection</span>
+                <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="currentColor" class="bi bi-arrow-right" viewBox="0 0 16 16">
+                    <path fill-rule="evenodd" d="M4 8a.5.5 0 0 1 .5-.5h5.793L8.146 5.354a.5.5 0 1 1 .708-.708l3 3a.5.5 0 0 1 0 .708l-3 3a.5.5 0 0 1-.708-.708L10.293 8.5H4.5A.5.5 0 0 1 4 8"/>
+                </svg>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+</section>
+<style>
+  /* =================================
+   FEATURED COLLECTIONS STYLES
+   ================================= */
+
+/* Main card styling with a transition for smooth hover effects */
+.featured-collections .collection-card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Image styling with a transition for the zoom effect */
+.featured-collections .collection-card .card-img {
+    transition: transform 0.4s ease;
+}
+
+/* On card hover, lift the card up and deepen the shadow */
+.featured-collections .collection-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 1rem 3rem rgba(0, 0, 0, 0.175) !important; /* Overrides Bootstrap shadow */
+}
+
+/* On card hover, zoom the image in slightly */
+.featured-collections .collection-card:hover .card-img {
+    transform: scale(1.05);
+}
+
+.featured-collections .collection-card .card-img-overlay {
+    background: linear-gradient(to top, rgba(0, 0, 0, 0.45) 0%, rgba(0, 0, 0, 0) 50%);
+    transition: background-color 0.3s ease;
+}
+
+.featured-collections .collection-card:hover .card-img-overlay {
+    background: linear-gradient(to top, rgba(0, 0, 0, 0.7) 0%, rgba(0, 0, 0, 0) 60%);
+}
+.featured-collections .collection-card h3 {
+    font-size: 2.2rem;
+    text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.3); 
+}
+.featured-collections .col-lg-6.d-flex h3 {
+    font-size: 1.8rem;
+}
+.featured-collections .btn svg {
+    transition: transform 0.3s ease;
+}
+
+.featured-collections .btn:hover svg {
+    transform: translateX(5px);
+}
+
+@media (max-width: 768px) {
+    .featured-collections .collection-card h3 {
+        font-size: 1.8rem; /* Reduce heading size on mobile */
+    }
+}
+</style>
+
+
+<!-- DEALS OF THE DAY SECTION -->
+<section>
+    <h2 class="text-center mb-4 fw-bold text-primary" style="font-size:2.2rem; letter-spacing:1px;">Deals of the Day</h2>
+    <p class="text-center text-muted mb-5" style="max-width:500px; margin:auto;">
+        Discover top categories and trending picks. Find everything you need for your style, home, and lifestyle!
+    </p>
+    <div class="container">
+        <div class="row g-4 justify-content-center">
+
+            <div class="col-11 col-sm-8 col-md-6 col-lg-4 col-xl-3">
+                <div class="product-card">
+                    <div class="card-image-wrapper">
+                        <img src="images/product-large-1.jpg" alt="Stylish Women's Top by Zara" class="card-img-top">
+                        <span class="badge bg-danger">Sale</span>
+                    </div>
+                    <div class="card-body">
+                        <p class="card-brand">Zara</p>
+                        <h5 class="card-title">Women's Top</h5>
+                        <p class="card-price">₹120.00</p>
+                    </div>
+                    <div class="card-footer">
+                        <div class="size-selector">
+                            <input type="radio" id="size-s-1" name="size-1" value="S" checked>
+                            <label for="size-s-1">S</label>
+                            <input type="radio" id="size-m-1" name="size-1" value="M">
+                            <label for="size-m-1">M</label>
+                            <input type="radio" id="size-l-1" name="size-1" value="L">
+                            <label for="size-l-1">L</label>
+                            <input type="radio" id="size-xl-1" name="size-1" value="XL">
+                            <label for="size-xl-1">XL</label>
+                        </div>
+                       <button class="btn btn-add-to-cart add-to-cart" data-name="Deals" data-price="0">Add to Cart</button>                   
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-11 col-sm-8 col-md-6 col-lg-4 col-xl-3">
+                <div class="product-card">
+                    <div class="card-image-wrapper">
+                        <img src="images/product-item2.jpg" alt="Yeezy 'I feel like Pablo' T-shirt" class="card-img-top">
+                    </div>
+                    <div class="card-body">
+                        <p class="card-brand">Yeezy</p>
+                        <h5 class="card-title">I feel like Pablo</h5>
+                        <p class="card-price">₹12000.00</p>
+                    </div>
+                    <div class="card-footer">
+                        <div class="size-selector">
+                            <input type="radio" id="size-s-2" name="size-2" value="S" checked>
+                            <label for="size-s-2">S</label>
+                            <input type="radio" id="size-m-2" name="size-2" value="M">
+                            <label for="size-m-2">M</label>
+                            <input type="radio" id="size-l-2" name="size-2" value="L">
+                            <label for="size-l-2">L</label>
+                            <input type="radio" id="size-xl-2" name="size-2" value="XL">
+                            <label for="size-xl-2">XL</label>
+                        </div>
+                       <button class="btn btn-add-to-cart add-to-cart"  data-name="Women's Top" data-price="120"data-image="images/product-large-1.jpg"> Add to Cart</button>                                     
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-11 col-sm-8 col-md-6 col-lg-4 col-xl-3">
+                <div class="product-card">
+                    <div class="card-image-wrapper">
+                        <img src="images/selling-products1.jpg" alt="Another stylish product" class="card-img-top">
+                    </div>
+                    <div class="card-body">
+                        <p class="card-brand">Yeezy</p>
+                        <h5 class="card-title">Classic Pablo Tee</h5>
+                        <p class="card-price">₹125.00</p>
+                    </div>
+                    <div class="card-footer">
+                        <div class="size-selector">
+                            <input type="radio" id="size-s-3" name="size-3" value="S" checked>
+                            <label for="size-s-3">S</label>
+                            <input type="radio" id="size-m-3" name="size-3" value="M">
+                            <label for="size-m-3">M</label>
+                            <input type="radio" id="size-l-3" name="size-3" value="L">
+                            <label for="size-l-3">L</label>
+                        </div>
+                         <button class="btn btn-add-to-cart add-to-cart" data-name="Deals" data-price="0">Add to Cart</button>                       
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-11 col-sm-8 col-md-6 col-lg-4 col-xl-3">
+                <div class="product-card">
+                    <div class="card-image-wrapper">
+                        <img src="images/selling-products2.jpg" alt="Dark Pablo T-shirt" class="card-img-top">
+                         <span class="badge bg-success">New</span>
+                    </div>
+                    <div class="card-body">
+                        <p class="card-brand">Yeezy</p>
+                        <h5 class="card-title">Dark Pablo Tee</h5>
+                        <p class="card-price">₹135.00</p>
+                    </div>
+                    <div class="card-footer">
+                        <div class="size-selector">
+                             <input type="radio" id="size-s-4" name="size-4" value="S" checked>
+                            <label for="size-s-4">S</label>
+                            <input type="radio" id="size-m-4" name="size-4" value="M">
+                            <label for="size-m-4">M</label>
+                            <input type="radio" id="size-l-4" name="size-4" value="L">
+                            <label for="size-l-4">L</label>
+                        </div>
+                        <button class="btn btn-add-to-cart add-to-cart" data-name="Deals" data-price="0">Add to Cart</button>                     
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-11 col-sm-8 col-md-6 col-lg-4 col-xl-3">
+                <div class="product-card">
+                    <div class="card-image-wrapper">
+                        <img src="images/selling-products5.jpg" alt="Yeezy 'I feel like Pablo' T-shirt" class="card-img-top">
+                    </div>
+                    <div class="card-body">
+                        <p class="card-brand">Yeezy</p>
+                        <h5 class="card-title">I feel like Pablo</h5>
+                        <p class="card-price">₹120.00</p>
+                    </div>
+                    <div class="card-footer">
+                        <div class="size-selector">
+                            <input type="radio" id="size-s-2" name="size-2" value="S" checked>
+                            <label for="size-s-2">S</label>
+                            <input type="radio" id="size-m-2" name="size-2" value="M">
+                            <label for="size-m-2">M</label>
+                            <input type="radio" id="size-l-2" name="size-2" value="L">
+                            <label for="size-l-2">L</label>
+                            <input type="radio" id="size-xl-2" name="size-2" value="XL">
+                            <label for="size-xl-2">XL</label>
+                        </div>
+                       <button class="btn btn-add-to-cart add-to-cart" data-name="Deals" data-price="0">Add to Cart</button>                                             
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-11 col-sm-8 col-md-6 col-lg-4 col-xl-3">
+                <div class="product-card">
+                    <div class="card-image-wrapper">
+                        <img src="images/selling-products4.jpg" alt="Yeezy 'I feel like Pablo' T-shirt" class="card-img-top">
+                    </div>
+                    <div class="card-body">
+                        <p class="card-brand">Yeezy</p>
+                        <h5 class="card-title">I feel like Pablo</h5>
+                        <p class="card-price">₹120.00</p>
+                    </div>
+                    <div class="card-footer">
+                        <div class="size-selector">
+                            <input type="radio" id="size-s-2" name="size-2" value="S" checked>
+                            <label for="size-s-2">S</label>
+                            <input type="radio" id="size-m-2" name="size-2" value="M">
+                            <label for="size-m-2">M</label>
+                            <input type="radio" id="size-l-2" name="size-2" value="L">
+                            <label for="size-l-2">L</label>
+                            <input type="radio" id="size-xl-2" name="size-2" value="XL">
+                            <label for="size-xl-2">XL</label>
+                        </div>
+                         <button class="btn btn-add-to-cart add-to-cart" data-name="Deals" data-price="0">Add to Cart</button>                     
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-11 col-sm-8 col-md-6 col-lg-4 col-xl-3">
+                <div class="product-card">
+                    <div class="card-image-wrapper">
+                        <img src="images/selling-products7.jpg" alt="Yeezy 'I feel like Pablo' T-shirt" class="card-img-top">
+                    </div>
+                    <div class="card-body">
+                        <p class="card-brand">Yeezy</p>
+                        <h5 class="card-title">I feel like Pablo</h5>
+                        <p class="card-price">₹120.00</p>
+                    </div>
+                    <div class="card-footer">
+                        <div class="size-selector">
+                            <input type="radio" id="size-s-2" name="size-2" value="S" checked>
+                            <label for="size-s-2">S</label>
+                            <input type="radio" id="size-m-2" name="size-2" value="M">
+                            <label for="size-m-2">M</label>
+                            <input type="radio" id="size-l-2" name="size-2" value="L">
+                            <label for="size-l-2">L</label>
+                            <input type="radio" id="size-xl-2" name="size-2" value="XL">
+                            <label for="size-xl-2">XL</label>
+                        </div>
+                        <button class="btn btn-add-to-cart add-to-cart" data-name="Deals" data-price="0">Add to Cart</button>                       
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-11 col-sm-8 col-md-6 col-lg-4 col-xl-3">
+                <div class="product-card">
+                    <div class="card-image-wrapper">
+                        <img src="images/selling-products9.jpg" alt="Yeezy 'I feel like Pablo' T-shirt" class="card-img-top">
+                    </div>
+                    <div class="card-body">
+                        <p class="card-brand">Yeezy</p>
+                        <h5 class="card-title">I feel like Pablo</h5>
+                        <p class="card-price">₹120.00</p>
+                    </div>
+                    <div class="card-footer">
+                        <div class="size-selector">
+                            <input type="radio" id="size-s-2" name="size-2" value="S" checked>
+                            <label for="size-s-2">S</label>
+                            <input type="radio" id="size-m-2" name="size-2" value="M">
+                            <label for="size-m-2">M</label>
+                            <input type="radio" id="size-l-2" name="size-2" value="L">
+                            <label for="size-l-2">L</label>
+                            <input type="radio" id="size-xl-2" name="size-2" value="XL">
+                            <label for="size-xl-2">XL</label>
+                        </div>
+                        <button class="btn btn-add-to-cart add-to-cart" data-name="Deals" data-price="0">Add to Cart</button>                    
+                    </div>
+                </div>
+            </div>
+            </div>
+    </div>
+</section>
+
+  </section>
+  <!-- Deals of the Day Section -->
+  <section class="container py-5 deals-section">
+        <h2 class="text-center mb-4 fw-bold text-primary">Deals of the Day</h2>
+        <p class="text-center text-muted mb-5" style="max-width:500px; margin:auto;">
+            Discover top categories and trending picks. Find everything you need for your style, home, and lifestyle!
+        </p>
+
+        <div class="deals-slider-container">
+            <div class="swiper mySwiper">
+                <div class="swiper-wrapper">
+
+                    <div class="swiper-slide">
+                        <div class="card deal-card border-0 shadow-sm h-100 text-center">
+                             <span class="discount-badge">50% OFF</span>
+                            <img src="images/yz 3.jpg" class="card-img-top" alt="men's fashion">
+                            <div class="card-body">
+                                <h5 class="card-title fw-semibold mb-1">men's watches</h5>
+                                <p class="card-text small text-muted mb-3">men's trendy clothing and accessories</p>
+                                <a href="#" class="btn btn-add-to-cart add-to-cart" data-name="Deals" data-price="0">Shop Now</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="swiper-slide">
+                        <div class="card deal-card border-0 shadow-sm h-100 text-center">
+                             <span class="discount-badge">50% OFF</span>
+                            <img src="images/yz 1.jpg" class="card-img-top" alt="men's fashion">
+                            <div class="card-body">
+                                <h5 class="card-title fw-semibold mb-1">men's jackets</h5>
+                                <p class="card-text small text-muted mb-3">men's trendy clothing and accessories</p>
+                                <a href="#" class="btn btn-add-to-cart add-to-cart" data-name="Deals" data-price="0">Shop Now</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="swiper-slide">
+                        <div class="card deal-card border-0 shadow-sm h-100 text-center">
+                             <span class="discount-badge">50% OFF</span>
+                            <img src="images/yz 2.jpg" class="card-img-top" alt="men's fashion">
+                            <div class="card-body">
+                                <h5 class="card-title fw-semibold mb-1">men's Fashion</h5>
+                                <p class="card-text small text-muted mb-3">Women's trendy long leather shoes</p>
+                                <a href="#" class="btn btn-add-to-cart add-to-cart" data-name="Deals" data-price="0">Shop Now</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="swiper-slide">
+                        <div class="card deal-card border-0 shadow-sm h-100 text-center">
+                            <span class="discount-badge">35% OFF</span>
+                            <img src="images/product-8.jpg" class="card-img-top" alt="Fashion Deals">
+                            <div class="card-body">
+                                <h5 class="card-title fw-semibold mb-1">Men's Fashion</h5>
+                                <p class="card-text small text-muted mb-3">Trendy apparel and outfits</p>
+                                 <a href="#" class="btn btn-add-to-cart add-to-cart" data-name="Deals" data-price="0">Shop Now</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="swiper-slide">
+                        <div class="card deal-card border-0 shadow-sm h-100 text-center">
+                             <span class="discount-badge">50% OFF</span>
+                            <img src="images/product-1.jpg" class="card-img-top" alt="women's fashion">
+                            <div class="card-body">
+                                <h5 class="card-title fw-semibold mb-1">Women's Fashion</h5>
+                                <p class="card-text small text-muted mb-3">Women's trendy clothing and accessories</p>
+                                <a href="#" class="btn btn-add-to-cart add-to-cart" data-name="Deals" data-price="0">Shop Now</a>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </section>
+    
+
+
+  <!-- About Us Section -->
+  <section class="about-section py-5 bg-light">
+    <div class="container">
+      <div class="row justify-content-center align-items-center gy-4 flex-column"></div>
+      <!-- Textual Content -->
+      <div class="col-lg-7 mx-auto text-center">
+        <h2 class="mb-3 text-primary fw-bold" style="font-size:2rem;">About Online Shopping</h2>
+        <p class="mb-3 text-muted">Founded in 2010, Online Shopping has grown into one of the region's top e-commerce
+          platforms. From a small startup, we've become a trusted brand in millions of homes.</p>
+        <p class="mb-4 text-muted">We're committed to delivering quality products at the best prices, backed by
+          industry-leading customer support and secure transactions.</p>
+        <h4 class="mb-3 text-secondary fw-semibold" style="font-size:1.25rem;">What We Offer</h4>
+        <ul class="list-unstyled d-flex flex-column align-items-center mx-auto" style="max-width:320px;"></ul>
+        <li class="mb-2"><i class="fas fa-shipping-fast text-success me-2"></i> Fast and reliable delivery</li>
+        <li class="mb-2"><i class="fas fa-undo text-warning me-2"></i> Easy returns & exchanges</li>
+        <li class="mb-2"><i class="fas fa-headset text-primary me-2"></i> 24/7 customer support</li>
+        <li class="mb-2"><i class="fas fa-lock text-danger me-2"></i> Secure payment options</li>
+        <li class="mb-2"><i class="fas fa-user-check text-info me-2"></i> Personalized recommendations</li>
+      </div>
+    </div>
+    </div>
+  </section>
+
+  <!-- Testimonials Section -->
+  <section class="user-feedback py-5">
+    <h1 class="text-center mb-5">Testimonials</h1>
+    <div class="container">
+      <div class="swiper reviewSwiper shadow rounded mx-auto mb-4 transparent-scroll" style="max-width: 1000px;">
+        <div class="swiper-wrapper">
+          <!-- User review 1 -->
+          <div class="swiper-slide text-center p-4">
+            <img src="https://randomuser.me/api/portraits/men/32.jpg" class="rounded-circle mb-3"
+              style="width:100px; height:80px; object-fit:cover;" alt="John Smith">
+            <p class="mb-2">I ordered a smartwatch and it arrived in just two days! The packaging was excellent, and the
+              product was exactly as described. Great value for money.</p>
+            <h5 class="mb-0">Aryan Raj</h5>
+          </div>
+          <!-- User review 2 -->
+          <div class="swiper-slide text-center p-4">
+            <img src="https://randomuser.me/api/portraits/men/45.jpg" class="rounded-circle mb-3"
+              style="width:100px; height:80px; object-fit:cover;" alt="Michael Lee">
+            <p class="mb-2">I purchased a set of wireless earbuds during the sale. The sound quality is amazing and
+              battery life lasts for days. Shopping experience was smooth and hassle-free.</p>
+            <h5 class="mb-0">Adarsh Mahato</h5>
+          </div>
+          <!-- User review 3 -->
+          <div class="swiper-slide text-center p-4">
+            <img src="https://randomuser.me/api/portraits/men/65.jpg" class="rounded-circle mb-3"
+              style="width:100px; height:80px; object-fit:cover;" alt="David Brown">
+            <p class="mb-2">Was a bit skeptical at first, but the customer support helped me choose the right laptop. It
+              arrived on time, works perfectly, and I even got a discount!</p>
+            <h5 class="mb-0">Sameer Johnson</h5>
+          </div>
+        </div>
+        <div class="swiper-pagination"></div>
+      </div>
+    </div>
+   
+  </section>
+
+
+  <!-- Footer -->
+  <footer class="bg-primary text-white pt-5 pb-3 mt-5">
+    <div class="container">
+      <div class="row gy-4">
+        <div class="col-md-3">
+          <h5 class="fw-bold mb-3">Online Shopping</h5>
+          <p class="small">Your one-stop shop for all your needs. Quality products, fast delivery, and excellent
+            customer service.</p>
+          <div class="social-icons mt-3">
+            <a href="https://www.facebook.com" class="text-white me-2"><i class="fab fa-facebook-f"></i></a>
+            <a href="https://www.twitter.com" class="text-white me-2"><i class="fab fa-twitter"></i></a>
+            <a href="https://www.instagram.com" class="text-white me-2"><i class="fab fa-instagram"></i></a>
+            <a href="https://www.linkedin.com" class="text-white me-2"><i class="fab fa-linkedin-in"></i></a>
+          </div>
+        </div>
+
+        <div class="col-md-3">
+          <h5 class="fw-bold mb-3">Quick Links</h5>
+          <ul class="list-unstyled small">
+            <li><a href="index.html" class="text-white text-decoration-none">Home</a></li>
+            <li><a href="about.html" class="text-white text-decoration-none">About Us</a></li>
+            <li><a href="#" class="text-white text-decoration-none">Products</a></li>
+            <li><a href="#" class="text-white text-decoration-none">Special Offers</a></li>
+            <li><a href="#" class="text-white text-decoration-none">New Arrivals</a></li>
+            <li><a href="contact.html" class="text-white text-decoration-none">Contact Us</a></li>
+          </ul>
+        </div>
+
+        <div class="col-md-3">
+          <h5 class="fw-bold mb-3">Customer Service</h5>
+          <ul class="list-unstyled small">
+            <li><a href="account.html" class="text-white text-decoration-none">My Account</a></li>
+            <li><a href="cart.html" class="text-white text-decoration-none">Order Tracking</a></li>
+            <li><a href="wishlist.html" class="text-white text-decoration-none">Wishlist</a></li>
+            <li><a href="shipping.html" class="text-white text-decoration-none">Shipping Policy</a></li>
+            <li><a href="returns.html" class="text-white text-decoration-none">Returns & Refunds</a></li>
+            <li><a href="faq.html" class="text-white text-decoration-none">FAQ</a></li>
+          </ul>
+        </div>
+
+        <div class="col-md-3">
+          <h5 class="fw-bold mb-3">Contact Info</h5>
+          <ul class="list-unstyled small mb-3">
+            <li class="mb-2"><i class="fas fa-map-marker-alt me-2"></i>Pantaloons (Eastern Mall, Ranchi)</li>
+            <li class="mb-2"><i class="fas fa-phone me-2"></i>+91 234567890</li>
+            <li class="mb-2"><i class="fas fa-envelope me-2"></i>info@onlineshopping.com</li>
+          </ul>
+          <form>
+            <div class="mb-2">
+              <input type="email" class="form-control form-control-sm" placeholder="Your email address">
+            </div>
+            <button type="submit" class="btn btn-light btn-sm w-100">Subscribe</button>
+          </form>
+        </div>
+      </div>
+      <hr class="border-light my-4">
+      <div class="footer-bottom text-center small">
+        <p class="mb-0">&copy; 2025 Online Shopping. All Rights Reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Bootstrap JS and dependencies -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  <!-- Font Awesome for icons -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/js/all.min.js"></script>
+  <!-- Swiper JS -->
+  <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+  <!-- Owl Carousel JS -->
+  <script src="jquery.min.js"></script>
+  <script src="https://unpkg.com/swiper/swiper-bundle.min.js"></script>
+
+
+    <!-- JS for Add to Cart -->
+  <script>
+  (function () {
+    const CART_KEY = "cart";
+
+    function getCart() {
+      return JSON.parse(localStorage.getItem(CART_KEY)) || [];
+    }
+
+    function saveCart(cart) {
+      localStorage.setItem(CART_KEY, JSON.stringify(cart));
+      updateCartCount();
+    }
+
+    function updateCartCount() {
+      const cart = getCart();
+      const count = cart.reduce((sum, item) => sum + (item.qty || 1), 0);
+      const badge = document.getElementById("cart-count");
+      if (badge) {
+        badge.textContent = count;
+      }
+    }
+
+    function parsePrice(priceText) {
+      if (!priceText) return 0;
+      const match = priceText.match(/[\d,.]+/);
+      if (!match) return 0;
+      const value = Number.parseFloat(match[0].replace(/,/g, ""));
+      return Number.isFinite(value) ? value : 0;
+    }
+
+    function getCard(el) {
+      return el.closest(".product-card, .deal-card");
+    }
+
+    function buildProduct(sourceEl) {
+      const card = getCard(sourceEl);
+      if (!card) return null;
+
+      const titleEl = card.querySelector(".card-title, h6, h5");
+      const priceEl = card.querySelector(".card-price, .text-success, .text-muted.small");
+      const imageEl = card.querySelector("img");
+
+      const dataName = sourceEl.dataset?.name ? sourceEl.dataset.name.trim() : "";
+      const dataPrice = Number.parseFloat(sourceEl.dataset?.price);
+      const dataImage = sourceEl.dataset?.image ? sourceEl.dataset.image.trim() : "";
+
+      const titleName = titleEl?.textContent.trim() || "";
+      const fallbackDataName = dataName && dataName.toLowerCase() !== "deals" ? dataName : "";
+      const name = titleName || fallbackDataName || imageEl?.alt?.trim() || "Product";
+      const price = Number.isFinite(dataPrice) && dataPrice > 0 ? dataPrice : parsePrice(priceEl?.textContent || "");
+      const image = dataImage || imageEl?.getAttribute("src") || "images/product-image.jpg";
+
+      return { name, price, image, qty: 1 };
+    }
+
+    function addToCart(product) {
+      if (!product) return;
+      const cart = getCart();
+      const existing = cart.find(item => item.name === product.name && item.image === product.image);
+
+      if (existing) {
+        existing.qty += 1;
+      } else {
+        cart.push(product);
+      }
+
+      saveCart(cart);
+      alert(product.name + " added to cart!");
+    }
+
+    document.addEventListener("DOMContentLoaded", function () {
+      updateCartCount();
+
+      document.querySelectorAll(".add-to-cart").forEach(button => {
+        button.addEventListener("click", function (event) {
+          if (this.tagName === "A") {
+            event.preventDefault();
+          }
+          addToCart(buildProduct(this));
+        });
+      });
+
+      document.querySelectorAll(".product-card img, .deal-card img").forEach(image => {
+        image.style.cursor = "pointer";
+        image.addEventListener("click", function () {
+          addToCart(buildProduct(this));
+        });
+      });
+    });
+  })();
+  </script>
+
+  <!-- main slider script -->
+  <script>
+class AutoSlider {
+  constructor() {
+    this.slider = document.getElementById('slider');
+    this.dots = document.querySelectorAll('.nav-dot');
+    this.prevBtn = document.getElementById('prevBtn');
+    this.nextBtn = document.getElementById('nextBtn');
+    this.progressBar = document.getElementById('progressBar');
+
+    this.currentSlide = 0;
+    this.totalSlides = 5;
+    this.autoSlideInterval = 5000; // 5 seconds
+    this.progressInterval = 50; 
+
+    this.autoSlideTimer = null;
+    this.progressTimer = null;
+    this.progressWidth = 0;
+
+    this.init();
+  }
+
+  init() {
+    this.setupEventListeners();
+    this.startAutoSlide();
+    this.updateProgressBar();
+  }
+
+  setupEventListeners() {
+    this.dots.forEach((dot, index) => {
+      dot.addEventListener('click', () => {
+        this.goToSlide(index);
+        this.resetAutoSlide();
+      });
+    });
+
+    this.prevBtn.addEventListener('click', () => {
+      this.previousSlide();
+      this.resetAutoSlide();
+    });
+
+    this.nextBtn.addEventListener('click', () => {
+      this.nextSlide();
+      this.resetAutoSlide();
+    });
+
+    this.slider.addEventListener('mouseenter', () => {
+      this.pauseAutoSlide();
+    });
+    this.slider.addEventListener('mouseleave', () => {
+      this.startAutoSlide();
+    });
+
+    // Keyboard navigation
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'ArrowLeft') {
+        this.previousSlide();
+        this.resetAutoSlide();
+      } else if (e.key === 'ArrowRight') {
+        this.nextSlide();
+        this.resetAutoSlide();
+      }
+    });
+
+    // Touch/swipe support
+    let startX = 0;
+    let endX = 0;
+    this.slider.addEventListener('touchstart', (e) => {
+      startX = e.touches[0].clientX;
+    });
+    this.slider.addEventListener('touchend', (e) => {
+      endX = e.changedTouches[0].clientX;
+      this.handleSwipe(startX, endX);
+    });
+  }
+
+  handleSwipe(startX, endX) {
+    const threshold = 50;
+    const diff = startX - endX;
+    if (Math.abs(diff) > threshold) {
+      if (diff > 0) {
+        this.nextSlide();
+      } else {
+        this.previousSlide();
+      }
+      this.resetAutoSlide();
+    }
+  }
+
+  goToSlide(slideIndex) {
+    this.currentSlide = slideIndex;
+    this.updateSlider();
+    this.updateDots();
+    this.resetProgressBar();
+  }
+
+  nextSlide() {
+    this.currentSlide = (this.currentSlide + 1) % this.totalSlides;
+    this.updateSlider();
+    this.updateDots();
+    this.resetProgressBar();
+  }
+
+  previousSlide() {
+    this.currentSlide = (this.currentSlide - 1 + this.totalSlides) % this.totalSlides;
+    this.updateSlider();
+    this.updateDots();
+    this.resetProgressBar();
+  }
+
+  updateSlider() {
+    const translateX = -this.currentSlide * 20; 
+    // FIX APPLIED HERE
+    this.slider.style.transform = `translateX(\${translateX}%)`; 
+
+    const currentSlideElement = this.slider.children[this.currentSlide];
+    const content = currentSlideElement.querySelector('.slide-content');
+    content.style.animation = 'none';
+    setTimeout(() => {
+      content.style.animation = 'slideInUp 1s ease-out';
+    }, 50);
+  }
+
+  updateDots() {
+    this.dots.forEach((dot, index) => {
+      dot.classList.toggle('active', index === this.currentSlide);
+    });
+  }
+
+  startAutoSlide() {
+    this.autoSlideTimer = setInterval(() => {
+      this.nextSlide();
+    }, this.autoSlideInterval);
+    this.updateProgressBar();
+  }
+
+  pauseAutoSlide() {
+    if (this.autoSlideTimer) {
+      clearInterval(this.autoSlideTimer);
+      this.autoSlideTimer = null;
+    }
+    if (this.progressTimer) {
+      clearInterval(this.progressTimer);
+      this.progressTimer = null;
+    }
+  }
+
+  resetAutoSlide() {
+    this.pauseAutoSlide();
+    this.startAutoSlide();
+  }
+
+  updateProgressBar() {
+    this.progressWidth = 0;
+    this.progressTimer = setInterval(() => {
+      this.progressWidth += (100 / (this.autoSlideInterval / this.progressInterval));
+      // FIX APPLIED HERE
+      this.progressBar.style.width = `\${this.progressWidth}%`; 
+      if (this.progressWidth >= 100) {
+        this.progressWidth = 0;
+      }
+    }, this.progressInterval);
+  }
+
+  resetProgressBar() {
+    this.progressWidth = 0;
+    this.progressBar.style.width = '0%';
+  }
+}
+
+document.addEventListener('DOMContentLoaded', () => {
+  new AutoSlider();
+});
+</script>
+
+ <script>
+      
+    // Swiper initialization for main banner
+    var mainSwiper = new Swiper(".mainSwiper", {
+      spaceBetween: 30,
+      centeredSlides: true,
+      autoplay: {
+        delay: 2500,
+        disableOnInteraction: false,
+      },
+      pagination: {
+        el: ".mainSwiper .swiper-pagination",
+        clickable: true,
+      },
+      navigation: {
+        nextEl: ".mainSwiper .swiper-button-next",
+        prevEl: ".mainSwiper .swiper-button-prev",
+      },
+    });
+
+    // Swiper initialization for user reviews
+    var reviewSwiper = new Swiper(".reviewSwiper", {
+      autoplay: {
+        delay: 3000,
+        disableOnInteraction: false,
+      },
+      pagination: {
+        el: ".reviewSwiper .swiper-pagination",
+        clickable: true,
+      },
+    });
+    </script>
+
+
+  <script>
+    var swiper = new Swiper(".mySwiper", {
+      slidesPerView: 3,       // show 3 cards at a time
+      spaceBetween: 20,       // gap between cards
+      loop: true,
+      autoplay: {
+        delay: 2500,          // moves every 2.5 sec
+        disableOnInteraction: false,
+      },
+      speed: 1000,            // animation speed for slide
+    });
+  </script>
+  
+</body>
+
+</html>

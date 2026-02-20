@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - Online Shopping</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/login.css">
+</head>
+
+<body>
+    <!-- Minimal Top Header: Social & Contact -->
+    <div class="top-header py-2 border-bottom bg-white">
+        <div class="container d-flex justify-content-between align-items-center">
+            <div class="social-icons">
+                <a href="https://www.facebook.com" class="text-muted me-3"><i class="fab fa-facebook-f"></i></a>
+                <a href="https://www.twitter.com" class="text-muted me-3"><i class="fab fa-twitter"></i></a>
+                <a href="https://www.instagram.com" class="text-muted me-3"><i class="fab fa-instagram"></i></a>
+                <a href="https://www.linkedin.com" class="text-muted me-3"><i class="fab fa-linkedin-in"></i></a>
+                <a href="https://www.youtube.com" class="text-muted"><i class="fab fa-youtube"></i></a>
+            </div>
+            <div class="contact-info small">
+                <a href="mailto:info@onlineshopping.com" class="text-muted me-3"><i
+                        class="fas fa-envelope me-1"></i>info@onlineshopping.com</a>
+                <a href="tel:+919999999999" class="text-muted"><i class="fas fa-phone me-1"></i>+91 99999 99999</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Minimalistic Header - Logo and Login -->
+    <header class="main-header py-3 bg-white border-bottom">
+        <div class="container d-flex justify-content-between align-items-center">
+            <!-- Logo & Minimalistic Title -->
+            <div class="d-flex align-items-center gap-2">
+                <img src="https://cdn-icons-png.flaticon.com/512/1170/1170678.png" alt="Logo"
+                    style="height:40px; width:auto;">
+                <span
+                    style="font-size:2rem; font-weight:600; letter-spacing:2px; color:#222; font-family:'Segoe UI',sans-serif;">Online
+                    Shopping</span>
+            </div>
+            <!-- Login/Register -->
+            <div>
+                <a href="index.html" class="btn btn-outline-secondary btn-sm me-2">Back to Home</a>
+                <a href="register.html" class="btn btn-primary btn-sm">Register</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Login Form Section -->
+    <section class="login-section py-5">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-md-6 col-lg-5">
+                    <div class="login-card">
+                        <div class="login-header text-center mb-4">
+                            <div class="login-icon mb-3">
+                                <i class="fas fa-user-circle"></i>
+                            </div>
+                            <h2 class="fw-bold text-primary">Welcome Back!</h2>
+                            <p class="text-muted">Sign in to your account to continue shopping</p>
+                        </div>
+
+                        <form action="#" method="POST" class="login-form">
+                            <div class="form-group mb-3">
+                                <label for="email" class="form-label">Email Address</label>
+                                <div class="input-group">
+                                    <span class="input-group-text"><i class="fas fa-envelope"></i></span>
+                                    <input type="email" class="form-control" id="email" name="email"
+                                        placeholder="Enter your email" required>
+                                </div>
+                            </div>
+
+                            <div class="form-group mb-3">
+                                <label for="password" class="form-label">Password</label>
+                                <div class="input-group">
+                                    <span class="input-group-text"><i class="fas fa-lock"></i></span>
+                                    <input type="password" class="form-control" id="password" name="password"
+                                        placeholder="Enter your password" required>
+                                    <button class="btn btn-outline-secondary" type="button" id="togglePassword">
+                                        <i class="fas fa-eye"></i>
+                                    </button>
+                                </div>
+                            </div>
+
+                            <div class="form-check mb-3">
+                                <input class="form-check-input" type="checkbox" id="rememberMe">
+                                <label class="form-check-label" for="rememberMe">
+                                    Remember me
+                                </label>
+                                <a href="#" class="float-end text-decoration-none">Forgot Password?</a>
+                            </div>
+
+                            <button type="submit" class="btn btn-primary w-100 py-2 mb-3">
+                                <i class="fas fa-sign-in-alt me-2"></i>Sign In
+                            </button>
+
+                            <div class="text-center">
+                                <p class="mb-0">Don't have an account? <a href="register.html"
+                                        class="text-decoration-none">Sign up here</a></p>
+                            </div>
+                        </form>
+
+                        <hr class="my-4">
+
+                        <div class="social-login text-center">
+                            <p class="text-muted mb-3">Or sign in with</p>
+                            <div class="d-flex gap-2 justify-content-center">
+                                <a href="https://www.Gmail.com" class="btn btn-outline-danger btn-sm">
+                                    <i class="fas fa-envelope me-1"></i> Gmail
+                                </a>
+
+                                <a href="https://www.facebook.com" class="btn btn-outline-primary btn-sm">
+                                    <i class="fab fa-facebook-f me-1"></i> Facebook
+                                </a>
+                                <a href="https://www.twitter.com" class="btn btn-outline-info btn-sm">
+                                    <i class="fab fa-twitter me-1"></i> Twitter
+                                </a>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+    <script type="module" src="js/firebase-login.js"></script>
+</body>
+
+</html>

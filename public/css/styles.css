@@ -1,0 +1,594 @@
+
+/* ROOT COLORS */
+:root {
+  --primary-color: #2036b4;
+  --accent-color: #ff5722;
+  --text-color: #212121;
+  --light-gray: #f7f7f7;
+  --dark-gray: #333333;
+  --card-radius: 12px;
+}
+
+/* GLOBAL RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* BODY & TYPOGRAPHY */
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  font-size: 1rem;
+  background-color: var(--light-gray);
+  color: var(--text-color);
+  line-height: 1.6;
+}
+
+/* HEADER */
+.main-header span {
+  color: var(--primary-color);
+}
+
+.btn-primary {
+  background-color: var(--primary-color);
+  border-color: var(--primary-color);
+}
+.btn-outline-primary {
+  border-color: var(--primary-color);
+  color: var(--primary-color);
+}
+.btn-outline-primary:hover {
+  background-color: var(--primary-color);
+  color: #fff;
+}
+
+/* NAVBAR */
+.navbar-dark .navbar-nav .nav-link.active,
+.navbar-dark .navbar-nav .nav-link:hover {
+  color: #ffc107;
+}
+
+
+
+/* ABOUT US SECTION ENHANCEMENTS */
+.about-section {
+    position: relative;
+    overflow: hidden;
+    /* Optional: Add a subtle linear gradient for depth */
+    background: linear-gradient(135deg, #f8f9fa, #e9ecef);
+}
+
+.about-section h2 {
+    font-family: 'Montserrat', sans-serif; /* Use a modern, readable font */
+    letter-spacing: 1px;
+    position: relative;
+}
+
+.about-section h2::after {
+    content: '';
+    display: block;
+    width: 60px;
+    height: 3px;
+    background-color: var(--primary-color);
+    margin: 10px auto 0;
+}
+
+.about-section p {
+    line-height: 1.8;
+}
+
+.about-section ul {
+    list-style: none;
+    padding: 0;
+    margin-top: 20px;
+    display: flex;
+    flex-wrap: wrap; /* Allows list items to wrap on smaller screens */
+    justify-content: center;
+    gap: 15px; /* Adds space between list items */
+}
+
+.about-section ul li {
+    background-color: #fff;
+    padding: 10px 20px;
+    border-radius: 50px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.about-section ul li:hover {
+    transform: translateY(-5px); /* Adds a subtle lift effect on hover */
+    box-shadow: 0 8px 12px rgba(0, 0, 0, 0.15);
+}
+
+.about-section ul li i {
+    font-size: 1.1rem;
+}
+
+/* FOOTER */
+footer {
+  font-size: 0.9rem;
+}
+footer h5 {
+  font-weight: bold;
+}
+footer .form-control-sm {
+  font-size: 0.85rem;
+}
+footer a:hover {
+  text-decoration: underline;
+}
+
+/* RESPONSIVENESS */
+@media screen and (max-width: 1200px) {
+  .main-header span {
+    font-size: 1.75rem;
+  }
+}
+
+@media screen and (max-width: 992px) {
+  .main-header span {
+    font-size: 1.6rem;
+  }
+}
+
+@media screen and (max-width: 768px) {
+  .main-header span {
+    font-size: 1.5rem;
+  }
+
+  .navbar .form-control {
+    width: 100px;
+  }
+
+  .card__content {
+    padding: 15px;
+  }
+}
+
+@media screen and (max-width: 576px) {
+  .main-header span {
+    font-size: 1.4rem;
+  }
+
+  .product-card {
+    min-height: auto;
+  }
+
+  .card-img-top {
+    height: 150px;
+  }
+
+  .card__content {
+    padding: 10px;
+  }
+}
+
+@media screen and (max-width: 400px) {
+  .main-header span {
+    font-size: 1.2rem;
+  }
+
+  .navbar .form-control {
+    width: 80px;
+    font-size: 0.8rem;
+  }
+
+  .btn,
+  .form-control {
+    font-size: 0.85rem;
+  }
+}
+
+@media screen and (max-width: 320px) {
+  .main-header span {
+    font-size: 1rem;
+  }
+
+  .btn,
+  .form-control {
+    font-size: 0.8rem;
+  }
+
+  .offer-img {
+    width: 40px;
+    height: 40px;
+  }
+
+  .special-card {
+    height: 160px;
+    min-width: 0;
+    padding: 5px;
+  }
+
+  .card__content {
+    padding: 5px;
+    font-size: 0.8rem;
+  }
+}
+
+/* =================================
+   CART BUTTON STYLES
+   ================================= */
+.cart-btn {
+  background: linear-gradient(135deg, #2036b4, #1a237e);
+  color: #fff;
+  border: none;
+  padding: 8px 15px;
+  border-radius: 50px;
+  transition: all 0.3s ease-in-out;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.2);
+}
+
+.cart-btn:hover {
+  background: linear-gradient(135deg, #1a237e, #2036b4);
+  transform: scale(1.05);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+}
+
+
+
+/* SPECIAL OFFERS STYLES */
+body {
+            font-family: 'Poppins', sans-serif;
+        }
+
+        .special-offers-section h2 {
+            font-size: 2.2rem;
+            letter-spacing: 1px;
+        }
+
+        /* --- NEW OFFER CARD STYLES --- */
+
+        .offer-card {
+            position: relative;
+            height: 350px;
+            border-radius: 16px;
+            overflow: hidden;
+            border: none;
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+            transition: transform 0.4s ease, box-shadow 0.4s ease;
+        }
+
+        .offer-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 12px 30px rgba(0, 0, 0, 0.2);
+        }
+
+        .offer-card-bg {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.4s ease;
+        }
+        
+        .offer-card:hover .offer-card-bg {
+            transform: scale(1.05);
+        }
+        
+        /* The "Glassmorphism" content box */
+        .offer-card-content {
+            position: absolute;
+            bottom: 20px;
+            left: 20px;
+            right: 20px;
+            
+            /* Glass effect */
+            background: rgba(255, 255, 255, 0.15);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px); /* For Safari */
+            
+            border-radius: 12px;
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            
+            padding: 20px;
+            text-align: center;
+            color: white;
+            
+            /* Animation */
+            opacity: 0;
+            transform: translateY(20px);
+            transition: opacity 0.4s ease, transform 0.4s ease;
+        }
+        
+        .offer-card:hover .offer-card-content {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        .offer-card-icon {
+            width: 50px;
+            height: 50px;
+            background: rgba(255, 255, 255, 0.9);
+            border-radius: 50%;
+            padding: 8px;
+            display: inline-block;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+            margin-bottom: 10px;
+            
+            /* Position relative for hover effect */
+            position: relative;
+            top: 0;
+            transition: top 0.3s ease;
+        }
+
+        .offer-card:hover .offer-card-icon {
+            top: -10px; /* Lift effect on hover */
+        }
+        
+        .offer-card-title {
+            font-size: 1.2rem;
+            font-weight: 700;
+            margin-bottom: 5px;
+            text-shadow: 1px 1px 3px rgba(0,0,0,0.3);
+        }
+
+        .offer-card-description {
+            font-size: 0.9rem;
+            margin-bottom: 15px;
+            opacity: 0.9;
+        }
+        
+        .offer-card .btn {
+            font-weight: 600;
+            border-radius: 50px;
+            padding: 8px 24px;
+        }
+/* =================================
+   PRODUCT CARD STYLES
+   ================================= */
+body {
+  background-color: #f8f9fa;
+  font-family: "Inter", sans-serif;
+}
+
+.product-card {
+  border: none;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.product-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+}
+
+.product-card img {
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+}
+
+.swiper-slide {
+  padding: 10px 0;
+}
+
+.add-to-cart-btn {
+  transition: background-color 0.3s ease, border-color 0.3s ease;
+  font-weight: 600;
+  border-radius: 8px;
+}
+
+/* =================================
+   ADVANCED PRODUCT CARD STYLES
+   ================================= */
+
+
+    /* General Styles */
+    :root {
+    --primary-color: #0d6efd;
+    --card-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    --card-shadow-hover: 0 8px 25px rgba(0, 0, 0, 0.15);
+    --border-radius: 12px;
+    --transition-speed: 0.3s;
+}
+
+body {
+    font-family: 'Lato', sans-serif;
+    background-color: #f8f9fa;
+}
+
+.product-card {
+    background-color: #fff;
+    border: 1px solid #e9ecef;
+    border-radius: var(--border-radius);
+    box-shadow: var(--card-shadow);
+    transition: all var(--transition-speed) ease;
+    overflow: hidden; /* Ensures child elements conform to border-radius */
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+}
+
+.product-card:hover {
+    transform: translateY(-5px);
+    box-shadow: var(--card-shadow-hover);
+}
+
+.card-image-wrapper {
+    position: relative;
+    overflow: hidden;
+}
+
+.card-img-top {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    transition: transform var(--transition-speed) ease;
+}
+
+.product-card:hover .card-img-top {
+    transform: scale(1.05);
+}
+
+.card-image-wrapper .badge {
+    position: absolute;
+    top: 1rem;
+    left: 1rem;
+    font-size: 0.75rem;
+    padding: 0.4em 0.7em;
+}
+
+.card-body {
+    padding: 1rem 1.25rem;
+    text-align: center;
+    flex-grow: 1;
+}
+
+.card-brand {
+    color: #6c757d;
+    font-size: 0.8rem;
+    text-transform: uppercase;
+    margin-bottom: 0.25rem;
+}
+
+.card-title {
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: #212529;
+    margin-bottom: 0.5rem;
+}
+
+.card-price {
+    font-size: 1.2rem;
+    font-weight: 700;
+    color: var(--primary-color);
+    margin-bottom: 0;
+}
+
+.card-footer {
+    padding: 0 1.25rem 1.25rem;
+    background: #fff;
+    border-top: none;
+    text-align: center;
+}
+
+/* --- Interactive Size Selector --- */
+.size-selector {
+    display: flex;
+    justify-content: center;
+    gap: 0.5rem;
+    margin-bottom: 1rem;
+}
+
+.size-selector input[type="radio"] {
+    display: none; /* Hide the actual radio button */
+}
+
+.size-selector label {
+    display: inline-block;
+    width: 35px;
+    height: 35px;
+    line-height: 35px;
+    text-align: center;
+    border: 1px solid #dee2e6;
+    border-radius: 50%;
+    cursor: pointer;
+    font-weight: 600;
+    font-size: 0.9rem;
+    transition: all 0.2s ease;
+}
+
+.size-selector input[type="radio"]:checked + label {
+    background-color: var(--primary-color);
+    color: #fff;
+    border-color: var(--primary-color);
+}
+
+.size-selector label:hover {
+    border-color: #adb5bd;
+}
+
+/* --- Add to Cart Button --- */
+.btn-add-to-cart {
+    background-color: var(--primary-color);
+    color: #fff;
+    border: none;
+    border-radius: 50px;
+    padding: 0.75rem 1.5rem;
+    width: 100%;
+    font-weight: 600;
+    text-transform: uppercase;
+    font-size: 0.9rem;
+    letter-spacing: 0.5px;
+    transition: background-color var(--transition-speed) ease;
+}
+
+.btn-add-to-cart:hover {
+    background-color: #0b5ed7; /* A darker shade of primary */
+    color: #fff;
+}
+
+
+
+/* =================================
+   ANIMATIONS
+   ================================= */
+@keyframes slideInUp {
+  from {
+    opacity: 0;
+    transform: translateY(50px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* =================================
+   RESPONSIVE STYLES
+   ================================= */
+@media (max-width: 768px) {
+  .slide-content h1 {
+    font-size: 2.5rem;
+  }
+
+  .slide-content p {
+    font-size: 1.1rem;
+  }
+
+  .arrow {
+    font-size: 1.5rem;
+    padding: 10px 15px;
+  }
+
+  .arrow-left {
+    left: 15px;
+  }
+
+  .arrow-right {
+    right: 15px;
+  }
+}
+
+@media (max-width: 480px) {
+  .slide-content h1 {
+    font-size: 2rem;
+  }
+
+  .slide-content p {
+    font-size: 1rem;
+  }
+
+  .cta-button {
+    padding: 12px 30px;
+    font-size: 1rem;
+  }
+}
+
+@media (max-width: 320px) {
+  .special-offers .special-card {
+    height: auto;
+  }
+
+  .special-offers .card__content {
+    padding: 16px;
+  }
+}
+
+
+
+
+
